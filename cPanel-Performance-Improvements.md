@@ -1,1 +1,0 @@
-A list of services to install or configurations to tweak to further improve a cPanel server's performance.
