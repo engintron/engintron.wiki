@@ -9,9 +9,9 @@
 
 Installation is a process that lasts only a few minutes. You'll need root SSH access to your cPanel server. Also check the current requirements (listed lower). If everything is ok, log in as root and type the following commands, one at a time:
 
-_$ cd /
-$ rm -f engintron.sh
-$ wget [https://raw.githubusercontent.com/nuevvo/engintron/master/engintron.sh](https://raw.githubusercontent.com/nuevvo/engintron/master/engintron.sh)
+_$ cd / 
+$ rm -f engintron.sh 
+$ wget [https://raw.githubusercontent.com/nuevvo/engintron/master/engintron.sh](https://raw.githubusercontent.com/nuevvo/engintron/master/engintron.sh) 
 $ bash engintron.sh install_
 
 The process will take a couple of minutes to complete and after that, Engintron will be installed on your cPanel server. Engintron has a nice user interface which is activated inside WHM, under the Plugins section. After installation, refresh WHM in your browser and you should see Engintron in the Plugins section (that the absolute last section in WHM's sidebar).
@@ -29,11 +29,11 @@ HOWEVER, if you have customized any of the 5 main Nginx configuration files (ngi
 
 If for some reason you forget to do this, login as root and navigate to Nginx's files to retrieve the backups of the configuration files which are automatically created when you re-install/update Engintron:
 
-_$ cd /etc/nginx
-$ cat nginx.conf.bak
-$ cat proxy_params_common.bak
-$ cat proxy_params_dynamic.bak
-$ cat proxy_params_static.bak
+_$ cd /etc/nginx 
+$ cat nginx.conf.bak 
+$ cat proxy_params_common.bak 
+$ cat proxy_params_dynamic.bak 
+$ cat proxy_params_static.bak 
 $ cat conf.d/default.conf.bak_
 
 This way you can view your previous changes so you can copy them to the new configuration files installed.
