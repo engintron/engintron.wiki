@@ -1,5 +1,3 @@
-# Troubleshooting
-
 If you edit any of the default Nginx files and you're worried if things may "break", you can choose to save any of its configuration files without reloading Nginx and then run the option "Check configuration for errors" to verify if everything is OK.
 
 If anything else happens, the two Nginx logs (access & error) are your first source of information.
