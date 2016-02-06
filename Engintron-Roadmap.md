@@ -5,7 +5,6 @@ This is a first draft of the new features to include in upcoming updates of Engi
 
 ### Features to consider for versions 1.5.x+ but before v2.0.0
 
-* Enable IPv6 support
 * Add APC(u) & Opcache GUIs for globally monitoring and controlling APC(u) & Opcache respectively
 * Generate free SSL certificates for all your server's domains using the newly founded SSL certificate authority "Let's Encrypt" (https://letsencrypt.org/)
 * If there is no need for SSL certificates, include a universal definition in Nginx for HTTS traffic as well, using a self signed certificate. When combined with a UCC/SAN SSL certificate (aka multi domain SSL certificate), it can directly provide SSL support for all domains on your cPanel server without setting up individual SSL certificates per domain. If you don't want to use a UCC/SAN SSL certificate and CloudFlare is an option for you, if you hook up all your cPanel server's domain to CloudFlare, you can use the "strict SSL" option in CloudFlare to provide a valid SSL certificate to all your domains by using an SSL connection between CloudFlare and your server.
@@ -23,3 +22,9 @@ This is a first draft of the new features to include in upcoming updates of Engi
 ### Features to consider for v2.0.0
 
 * Redesigned WHM app dashboard for Engintron - the purpose is to make Engintron your go-to dashboard when logged in WHM
+
+
+### COMPLETED
+
+* Enable IPv6 support [added in v1.5.1]
+* CentOS 5 compatibility [added in v1.5.1]
