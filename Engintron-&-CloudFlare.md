@@ -4,6 +4,8 @@ With the introduction of the "custom_rules" Nginx configuration file, you have a
 
 What you essentially need to do is set your server's IP addresses (the shared IP as well as any dedicated IPs pointing to certain domains) and then restart Nginx. All this process can be done entirely via the Engintron app in WHM.
 
+And we even include a few handy redirect tools for HTTPS to HTTP (with exclusions of course) so you don't have to create page rules in CloudFlare for each domain or add .htaccess rules in Apache.
+
 There are a few important things to remember though:
 
 - If you use SSL via CloudFlare, make sure you choose "Flexible SSL" inside "Crypto" settings. This way all HTTPS traffic from CloudFlare will be proxied to your Nginx HTTP port and thus you'll benefit both in terms of caching and overall performance.
