@@ -19,6 +19,7 @@ This is a first draft of the new features to include in upcoming updates of Engi
 * Utilities: integrate MySQL diagnostics tools like tuning-primer.sh or MySQLTuner.pl,
 * Utilities: integrate the MySQL Frag Finder (& Fixer) tool to easily optimize all the server's databases, either manually or via a cron job.
 * Utilities: crontab editor for the root user to easily add/edit custom system-wide cron jobs.
+* Utilities: add option to purge all Nginx logs with a single command in the Engintron WHM app.
 
 
 ### Features to consider for v2.0.0
