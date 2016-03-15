@@ -25,6 +25,7 @@ This is a first draft of the new features to include in upcoming updates of Engi
 ### Features to consider for v2.0.0
 
 * Redesigned WHM app dashboard for Engintron - the purpose is to make Engintron your go-to dashboard when logged in WHM
+![Engintron v2](https://engintron.com/assets/screenshots/2.0.0_mockup.png)
 
 
 ### COMPLETED
