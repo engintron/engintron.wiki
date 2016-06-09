@@ -8,7 +8,7 @@ Some examples include:
 Below we cover 2 specific (popular) use cases for such custom rules in Nginx. Remember that you should edit the "Custom Rules" file via Engintron's WHM app.
 
 
-== FOR USE WITH CLOUDFLARE
+## FOR USE WITH CLOUDFLARE
 
 a) If you wish to use CloudFlare for any (or all) of your sites that use your server's SHARED IP address, you will have to provide this shared IP address below otherwise you'll get errors from CloudFlare. Uncomment the following line if all your sites on the shared (main) IP of your server are on CloudFlare:
 
@@ -36,7 +36,7 @@ c) It is possible to force-redirect all your domains on CloudFlare to HTTPS if y
 
 
 
-=== DOMAIN EXCLUSIONS
+## DOMAIN EXCLUSIONS
 By default, Nginx will redirect requests to the right domain IP.
 
 However there are cases where you want to enter a dedicated IP for use with Nginx:
