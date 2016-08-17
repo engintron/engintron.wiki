@@ -2,6 +2,7 @@ _(Last updated: Aug 2016)_
 
 ### Features to consider for Engintron v1.7.0 or newer (but before v2.0.0)
 
+* Refactor codebase, group all files under /usr/local/src/engintron/ & /etc/nginx/ with symlinks to everywhere else.
 * Update the Engintron WHM app dashboard with a new configuration page that will automate tasks like enabling micro-cache or enabling CloudFlare support, without the need to modify any configuration files directly.
 * Add a more "controlled" caching option for popular CMSs like WordPress (and others I presume), in order to provide further performance improvements with a cache the expires after minutes, not just a 1 second micro-cache. The point is to apply rules specific to these CMSs so user generated content is properly excluded from caching.
 * Generate free SSL certificates for all your server's domains using the newly founded SSL certificate authority "Let's Encrypt" (https://letsencrypt.org/)
