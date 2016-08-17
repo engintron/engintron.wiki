@@ -1,9 +1,6 @@
-_(Last updated: Feb 2016)_
+_(Last updated: Aug 2016)_
 
-This is a first draft of the new features to include in upcoming updates of Engintron, starting from version 1.5.1.
-
-
-### Features to consider for versions 1.5.x+ but before v2.0.0
+### Features to consider for Engintron v1.7.0 or newer (but before v2.0.0)
 
 * Update the Engintron WHM app dashboard with a new configuration page that will automate tasks like enabling micro-cache or enabling CloudFlare support, without the need to modify any configuration files directly.
 * Add a more "controlled" caching option for popular CMSs like WordPress (and others I presume), in order to provide further performance improvements with a cache the expires after minutes, not just a 1 second micro-cache. The point is to apply rules specific to these CMSs so user generated content is properly excluded from caching.
@@ -21,7 +18,7 @@ This is a first draft of the new features to include in upcoming updates of Engi
 * Proper AWStats logging.
 
 
-### Features to consider for v2.0.0
+### Features to consider for Engintron v2.0.0 or newer
 
 * Redesigned WHM app dashboard for Engintron - the purpose is to make Engintron your go-to dashboard when logged in WHM
 ![Engintron v2](https://engintron.com/assets/screenshots/2.0.0_mockup.png)
