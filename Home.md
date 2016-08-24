@@ -15,7 +15,8 @@ Documents are organized in the following sections...
 * [Changelog](https://github.com/engintron/engintron/wiki/Changelog)
 * [Engintron Roadmap](https://github.com/engintron/engintron/wiki/Engintron-Roadmap)
 
-## ADDITIONAL SETUP & GOTCHAS
+## ADDITIONAL INFO, SETUP & GOTCHAS
+* [About Engintron's micro caching features](https://github.com/engintron/engintron/wiki/About-Engintron's-micro-caching-features)
 * [Engintron & the "Custom Rules" file (for Nginx)](https://github.com/engintron/engintron/wiki/Engintron-&-the-%22Custom-Rules%22-file-(for-Nginx))
 * [Engintron & (under development) domains that don't yet resolve (point) to your cPanel server](https://github.com/engintron/engintron/wiki/Engintron-&-(under-development)-domains-that-don't-yet-resolve-(point)-to-your-cPanel-server)
 * [Engintron & CloudFlare](https://github.com/engintron/engintron/wiki/Engintron-&-CloudFlare)
