@@ -1,15 +1,15 @@
-_Aug 19th, 2016 - v1.7.1_
+### Aug 19th, 2016 - v1.7.1
 
 *   Addressed potential security issue where Nginx becomes an open proxy when Engintron is disabled and Nginx is switched to port 8080.
 *   The "Enable/Disable Engintron" toggler in the Engintron WHM app will now properly display the target state to switch to, e.g. either "Enable Engintron" or "Disable Engintron".
 
-_Aug 17th, 2016 - v1.7.0_
+### Aug 17th, 2016 - v1.7.0
 
 *   Engintron is now EasyApache 4 compatible.
 *   Added option to edit the system's crontab file
 *   New CLI options added - explore with "/engintron.sh -h"
 
-_Jul 19th, 2016 - v1.6.2_
+### Jul 19th, 2016 - v1.6.2
 
 *   Protect your cPanel server from the [httpoxy](https://httpoxy.org/) vulnerability with the help of Nginx, by setting the "HTTP Proxy" header to null.
 *   Install mod_remoteip using the source file provided from the Engintron repo on GitHub. Many installations previously dealt with failed downloads of that file from the official Apache code repo, which resulted in mod_remoteip not being installed at all and thus Nginx could not pass the visitor's IP back to Apache.
@@ -24,29 +24,29 @@ _Jul 19th, 2016 - v1.6.2_
 *   Fixed Nginx cache/temp folder reporting in CentOS 7 (or other systemd based distros where cPanel works).
 *   Code changes to make Engintron utilize the WHM API v1 where possible.
 
-_Feb 19th, 2016 - v1.6.1_
+### Feb 19th, 2016 - v1.6.1
 
 *   Engintron will now (be default) modify Apache's log format to allow for the proper inclusion of a visitor's IP in all systems. The change is merged with Apache's configuration so it's protected if Apache settings are modified via WHM. If you uninstall Engintron, Apache's log format is reverted to its previous state.
 
-_Feb 14th, 2016 - v1.6.0_
+### Feb 14th, 2016 - v1.6.0
 
 *   Introducing new "custom_rules" file (fully editable from within WHM) for you to store any custom Nginx rules or redirects. These include custom setup for CloudFlare or for certain domains. The only thing you need to edit to apply any rules from now on is "custom_rules" and that's why upon updates, we keep a copy of that file and display it within WHM so you can easily copy/paste your custom Nginx rules before the update to the new "custom_rules" file being installed. We could simply keep that file for you, but breaking changes may be introduced so it's always good to be able to keep up to date.
 *   CloudFlare integration is now easier than ever. All you have to do is set your shared or any dedicated IPs. We also include some handy redirect rules for CloudFlare, for HTTP to HTTPS. Just uncomment whatever you want to use.
 *   Introducing version update checker. If you already have v1.5.3, you'll see the first update notice when you visit Engintron in WHM. Upgrading is as simple as clicking a link in the app.
 
-_Feb 12th, 2016 - v1.5.3_
+### Feb 12th, 2016 - v1.5.3
 
 *   Micro-caching is now enabled by default. Extensive tests have shown that there are no issues caused when micro-caching is enabled. In fact, performance is exponentially increased when micro-caching is on, which is the reason why Engintron now ships with this option on.
 *   Improvements to the installer - if any of the Apache modules (RPAF or RemoteIP) fail to install, we just skip that part without causing Apache to stop working because of missing .so files.
 *   Increased default timeouts in nginx.conf to minimize 504 errors from slow backends.
 *   Added a more reliable way to restart Nginx if another Nginx plugin for cPanel was previously uninstalled leaving Nginx still binding to port 80.
 
-_Feb 7th, 2016 - v1.5.2_
+### Feb 7th, 2016 - v1.5.2
 
 *   Added CentOS 7 support (installer worked fine since 1.5.0, however a few controls in the WHM app did not output the correct messages)
 *   Added option to update or re-install Engintron from within WHM, via the Engintron app under "Plugins"
 
-_Feb 6th, 2016 - v1.5.1_
+### Feb 6th, 2016 - v1.5.1
 
 *   General installer/uninstaller improvements
 *   Improved compatibility with CentOS 5
@@ -58,7 +58,7 @@ _Feb 6th, 2016 - v1.5.1_
 *   Fixed /favicon.ico and /robots.txt loading - previously these files were blocked due to a mismatch in their respective definitions
 *   Updated retrieval location for mod_rpaf to ensure proper installation on all CentOS releases
 
-_Feb 1st, 2016 - v1.5.0_
+### Feb 1st, 2016 - v1.5.0
 
 *   Complete re-write of the main installer script as well as the app dashboard
 *   vhost sync'ing is no longer needed - you add new domains via cPanel and it just works
@@ -66,17 +66,17 @@ _Feb 1st, 2016 - v1.5.0_
 *   Proper client side caching for all types of content
 *   Compatible with domains served via CloudFlare
 
-_Dec 23rd, 2014 - v1.0.4 Build 20141223_
+### Dec 23rd, 2014 - v1.0.4 Build 20141223
 
 *   Updated static asset loading from an HTTPS source
 
-_Dec 3rd, 2014 - v1.0.4 Build 20141203_
+### Dec 3rd, 2014 - v1.0.4 Build 20141203
 
 *   Since mod_rpaf was dropped from its original developer, it's now been updated with the fork that's been actively maintained here: https://github.com/gnif/mod_rpaf
 *   Moved all static assets of the app dashboard onto GitHub's CDN. This simply results to a cleaner Engintron script.
 *   Removed the line "proxy_hide_header Set-Cookie;" from proxy.conf as it was causing issues with WordPress websites not being properly cached (thank you @AgentGod)
 
-_May 30th, 2014 - v1.0.3_
+### May 30th, 2014 - v1.0.3
 
 *   Fixed compatibility with Munin, added Nginx tracking in Munin
 *   Enabled access logs for domains, but static file logging is disabled for performance reasons
