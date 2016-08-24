@@ -28,6 +28,7 @@ Documents are organized in sections:
 * [Install APC(u) in cPanel](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Install-APC(u)-in-cPanel)
 * [Optimizing CentOS](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-CentOS)
 
--- Thanks for using Engintron!
+==
+-- Thank you for using Engintron!
 
 _(updateAugustst 2016)_
