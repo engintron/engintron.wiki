@@ -31,4 +31,4 @@ Documents are organized in sections:
 ==
 -- Thank you for using Engintron!
 
-_(updateAugustst 2016)_
+_(updated August 2016)_
