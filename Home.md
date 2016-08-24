@@ -12,6 +12,7 @@ Documents are organized in the following sections...
 * [Uninstalling](https://github.com/engintron/engintron/wiki/03.-Uninstalling)
 * [Using Engintron](https://github.com/engintron/engintron/wiki/04.-Using-Engintron)
 * [Why is Engintron a better solution compared to other Nginx installers for cPanel](https://github.com/engintron/engintron/wiki/05.-Why-is-Engintron-a-better-solution-compared-to-other-Nginx-installers-for-cPanel)
+* [FAQ](https://github.com/engintron/engintron/wiki/FAQ)
 * [Changelog](https://github.com/engintron/engintron/wiki/Changelog)
 * [Engintron Roadmap](https://github.com/engintron/engintron/wiki/Engintron-Roadmap)
 
