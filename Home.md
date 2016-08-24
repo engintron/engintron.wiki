@@ -8,25 +8,25 @@ Documents are organized in sections:
 
 ## GENERAL
 * [Preface](https://github.com/engintron/engintron/wiki/01.-Preface)
-* Installation (and updates)
-* Uninstalling
-* Using Engintron
-* Why is Engintron a better solution compared to other Nginx installers for cPanel
-* Changelog
-* Engintron Roadmap
+* [Installation (and updates)](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates))
+* [Uninstalling](https://github.com/engintron/engintron/wiki/03.-Uninstalling)
+* [Using Engintron](https://github.com/engintron/engintron/wiki/04.-Using-Engintron)
+* [Why is Engintron a better solution compared to other Nginx installers for cPanel](https://github.com/engintron/engintron/wiki/05.-Why-is-Engintron-a-better-solution-compared-to-other-Nginx-installers-for-cPanel)
+* [Changelog](https://github.com/engintron/engintron/wiki/Changelog)
+* [Engintron Roadmap](https://github.com/engintron/engintron/wiki/Engintron-Roadmap)
 
 ## ADDITIONAL SETUP & GOTCHAS
-* Engintron & (under development) domains that don't yet resolve (point) to your cPanel server
-* Engintron & CloudFlare
-* Engintron & the "Custom Rules" file (for Nginx)
+* [Engintron & the "Custom Rules" file (for Nginx)](https://github.com/engintron/engintron/wiki/Engintron-&-the-%22Custom-Rules%22-file-(for-Nginx))
+* [Engintron & (under development) domains that don't yet resolve (point) to your cPanel server](https://github.com/engintron/engintron/wiki/Engintron-&-(under-development)-domains-that-don't-yet-resolve-(point)-to-your-cPanel-server)
+* [Engintron & CloudFlare](https://github.com/engintron/engintron/wiki/Engintron-&-CloudFlare)
 
 ## BEYOND ENGINTRON - OPTIMIZATION GUIDES
-* cPanel WHM initial optimal setup
-* Optimizing MySQL
-* Optimizing PHP FastCGI
-* Optimizing Apache
-* Install APC(u) in cPanel
-* Optimizing CentOS
+* [cPanel WHM initial optimal setup](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-cPanel-WHM-initial-optimal-setup)
+* [Optimizing MySQL](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-MySQL)
+* [Optimizing Apache](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-Apache)
+* [Optimizing PHP FastCGI](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-PHP-FastCGI)
+* [Install APC(u) in cPanel](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Install-APC(u)-in-cPanel)
+* [Optimizing CentOS](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-CentOS)
 
 -- Thanks for using Engintron!
 
