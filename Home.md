@@ -4,7 +4,7 @@ This is where we document how Engintron works as well as optimization guides for
 
 Looking for future development of Engintron? Have a look at the Development Roadmap: https://github.com/engintron/engintron/wiki/Engintron-Roadmap
 
-Documents are organized in sections:
+Documents are organized in the following sections...
 
 ## GENERAL
 * [Preface](https://github.com/engintron/engintron/wiki/01.-Preface)
