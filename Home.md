@@ -30,6 +30,10 @@ Documents are organized in the following sections...
 * [Install APC(u) in cPanel](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Install-APC(u)-in-cPanel)
 * [Optimizing CentOS](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-CentOS)
 
+
+## EXTENDING ENGINTRON
+* [3rd party scripts for Engintron](https://github.com/engintron/engintron/wiki/3rd-party-scripts-for-Engintron)
+
 ==
 -- Thank you for using Engintron!
 
