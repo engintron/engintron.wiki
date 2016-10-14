@@ -23,8 +23,8 @@ Let's see what happens here.
 First we create a variable for Nginx to hold the entire current URL as served to your site visitors. Then, inside the if statement's condition, we execute domain-only and domain path exclusions based on simple regular expressions. Each exclusion is separated from the next using the colon (|) character.
 
 So in the example above, we exclude:
-* The domain "domain1.tld" and all its subdomains ENTIRELY. This is because www.domain1.tld and subdomain.domain1.tld both include "domain1.tld" in them and since this is a regular expression, the exclusion is matched for both.
-* The subdomain "forum.domain2.tld" and all its contents are excluded entirely from caching. However if "www.domain2.tld" exists, it is NOT excluded.
+* The domain "domain1.tld" and all its subdomains ENTIRELY. This is because "www.domain1.tld" and "subdomain.domain1.tld" both include "domain1.tld" in them and since this is a regular expression, the exclusion is matched for both.
+* The subdomain "forum.domain2.tld" and all its contents are excluded entirely from caching. However "domain2.tld" and of course "www.domain2.tld" (if the latter exists in your DNS setup) are both NOT excluded.
 * The domain path "domain3.tld/community" and all URLs including that path are completely excluded from caching. So "www.domain3.tld/community/login" and "www.domain3.tld/community/latest-posts" are both excluded entirely from caching.
 * The domain path (probably to a single page) "domain4.tld/path/to/some/form" is entirely excluded from caching.
 
