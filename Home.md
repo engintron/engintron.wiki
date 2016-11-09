@@ -34,6 +34,7 @@ Documents are organized in the following sections...
 
 ## TROUBLESHOOTING
 * [Fix "localhost could not be resolved" entries in your Nginx log files](https://github.com/engintron/engintron/wiki/Fix-%22localhost-could-not-be-resolved%22-entries-in-your-Nginx-log-files)
+* [How to uninstall other Nginx plugins for cPanel (before installing Engintron)](https://github.com/engintron/engintron/wiki/How-to-uninstall-other-Nginx-plugins-for-cPanel-(before-installing-Engintron))
 
 
 ## EXTENDING ENGINTRON
