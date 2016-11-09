@@ -32,6 +32,10 @@ Documents are organized in the following sections...
 * [Optimizing CentOS](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-CentOS)
 
 
+## TROUBLESHOOTING
+* [Fix "localhost could not be resolved" entries in your Nginx log files](https://github.com/engintron/engintron/wiki/Fix-%22localhost-could-not-be-resolved%22-entries-in-your-Nginx-log-files)
+
+
 ## EXTENDING ENGINTRON
 * [3rd party scripts for Engintron](https://github.com/engintron/engintron/wiki/3rd-party-scripts-for-Engintron)
 
