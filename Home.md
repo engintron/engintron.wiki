@@ -20,8 +20,8 @@ Documents are organized in the following sections...
 * [About Engintron's micro caching features](https://github.com/engintron/engintron/wiki/About-Engintron's-micro-caching-features)
 * [Excluding specific domains or domain paths from micro caching](https://github.com/engintron/engintron/wiki/Excluding-specific-domains-or-domain-paths-from-micro-caching)
 * [Engintron & the "Custom Rules" file (for Nginx)](https://github.com/engintron/engintron/wiki/Engintron-&-the-%22Custom-Rules%22-file-(for-Nginx))
-* [Engintron & (under development) domains that don't yet resolve (point) to your cPanel server](https://github.com/engintron/engintron/wiki/Engintron-&-(under-development)-domains-that-don't-yet-resolve-(point)-to-your-cPanel-server)
 * [Engintron & CloudFlare](https://github.com/engintron/engintron/wiki/Engintron-&-CloudFlare)
+* [Engintron & (under development) domains that don't yet resolve (point) to your cPanel server](https://github.com/engintron/engintron/wiki/Engintron-&-(under-development)-domains-that-don't-yet-resolve-(point)-to-your-cPanel-server)
 
 ## BEYOND ENGINTRON - OPTIMIZATION GUIDES
 * [cPanel WHM initial optimal setup](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-cPanel-WHM-initial-optimal-setup)
@@ -33,8 +33,9 @@ Documents are organized in the following sections...
 
 
 ## TROUBLESHOOTING
-* [Fix "localhost could not be resolved" entries in your Nginx log files](https://github.com/engintron/engintron/wiki/Fix-%22localhost-could-not-be-resolved%22-entries-in-your-Nginx-log-files)
 * [How to uninstall other Nginx plugins for cPanel (before installing Engintron)](https://github.com/engintron/engintron/wiki/How-to-uninstall-other-Nginx-plugins-for-cPanel-(before-installing-Engintron))
+* [Fix "localhost could not be resolved" entries in your Nginx log files](https://github.com/engintron/engintron/wiki/Fix-%22localhost-could-not-be-resolved%22-entries-in-your-Nginx-log-files)
+* [Fix "110: Connection timed out" errors appearing in Nginx logs](https://github.com/engintron/engintron/wiki/Fix-%22110:-Connection-timed-out%22-errors-appearing-in-Nginx-logs)
 
 
 ## EXTENDING ENGINTRON
