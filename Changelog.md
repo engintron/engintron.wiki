@@ -1,5 +1,17 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Nov 19th, 2016 - v1.7.3
+
+* Engintron will now install as a cPanel registered app (previous it was just switching the related option in cPanel off)
+* Fix Nginx logs filling up with failed connections to "localhost".
+* You can now use a "?nocache" query string to force-bypass Nginx's micro-cache when testing. Additionally, if you use this query string in static files while developing a website on your server, static files like CSS & JS will not be cached internally by Nginx.
+* Significantly improved HTTP header handling for both dynamic & static files. Especially with static files, large files like videos, music, documents, archives etc. are now directly streamed from Apache. This will resolve huge Nginx caches being created for site heavy on such media, document & archive files.
+* Improved CMS exclusions and added support for WordPress' WooCommerce plugin.
+* Added support for separate cache when a browser identifies itself to the server as "mobile" (iPhone, iPod, iPad and Android). This will allow plugins like WPtouch to work just fine with WordPress and Nginx's micro-caching.
+* Improved the exclusions that you can add in "custom rules". It is now possible to exclude domains or even URL paths from either micro-caching or static file caching or even both.
+* Added support for cPanel's special subdomains like webmail.domain.com, cpanel.domain.com etc. All these will now properly redirect to cPanel's respective apps.
+* Fixed a bug in Engintron's WHM app where the checkbox to restart various services after editing a file simply failed. It now works properly and also logs the state of the services in the notifier bubble showing up on the top-right after editing a file and saving.
+
 ### Aug 30th, 2016 - v1.7.2
 
 *   Added CMS specific exclusions for the dynamic cache (Joomla, K2 for Joomla, WordPress and IPB supported for now). This allows to use longer cache times (beyond the 1 sec micro-cache shipped by default with Engintron), e.g. 1 or 2 mins or more, for even better performance, without affecting logged-in users. That's because Nginx now detects cookies and paths used by the CMSs currently supported to switch off its cache entirely. Check the proxy_params_dynamic configuration file for more info... ***However for Joomla specifically*** you MUST have a certain entry point for users to login. Engintron will exclude the URLs /login and /connect by default, if you wish to create menu items to these URLs where you can place your site's login page. These "entry point" pages/URLs make sure that Nginx's cache is switched off when these URLs are accessed, thus allowing Joomla to serve a fresh page to each user with the correct form token ID and therefore allow the user to login without getting an "invalid token" warnings.
