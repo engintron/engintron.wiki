@@ -92,6 +92,10 @@ _**IMPORTANT!** After you update Engintron to v1.7.3 and click on the menu link 
 *   Proper client side caching for all types of content
 *   Compatible with domains served via CloudFlare
 
+
+***
+
+
 ### Dec 23rd, 2014 - v1.0.4 Build 20141223
 
 *   Updated static asset loading from an HTTPS source
