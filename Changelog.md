@@ -2,15 +2,16 @@
 
 ### Nov 19th, 2016 - v1.7.3
 
-* Engintron will now install as a cPanel registered app (previous it was just switching the related option in cPanel off)
-* Fix Nginx logs filling up with failed connections to "localhost".
+* Engintron will now install as a cPanel registered app (previously it was just switching the related option in cPanel off - sorry for that folks!)
+* Fix Nginx logs filling up with failed connections to "localhost" from apps requesting "localhost" internally.
 * You can now use a "?nocache" query string to force-bypass Nginx's micro-cache when testing. Additionally, if you use this query string in static files while developing a website on your server, static files like CSS & JS will not be cached internally by Nginx.
 * Significantly improved HTTP header handling for both dynamic & static files. Especially with static files, large files like videos, music, documents, archives etc. are now directly streamed from Apache. This will resolve huge Nginx caches being created for site heavy on such media, document & archive files.
 * Improved CMS exclusions and added support for WordPress' WooCommerce plugin.
 * Added support for separate cache when a browser identifies itself to the server as "mobile" (iPhone, iPod, iPad and Android). This will allow plugins like WPtouch to work just fine with WordPress and Nginx's micro-caching.
 * Improved the exclusions that you can add in "custom rules". It is now possible to exclude domains or even URL paths from either micro-caching or static file caching or even both.
 * Added support for cPanel's special subdomains like webmail.domain.com, cpanel.domain.com etc. All these will now properly redirect to cPanel's respective apps.
-* Fixed a bug in Engintron's WHM app where the checkbox to restart various services after editing a file simply failed. It now works properly and also logs the state of the services in the notifier bubble showing up on the top-right after editing a file and saving.
+* Fixed a bug in Engintron's WHM app where the checkbox to trigger a service reload/restart after editing a file simply failed. It now works properly and also logs the state of the services reloaded/restarted in the notifier bubble showing up on the top-right corner, after editing a file and saving.
+* For advanced users who REALLY know what they're doing, there is now a (commented) section in "proxy_params_dynamic" which explains how to trigger both client & server side caching in Nginx for the ultimate performance. This way, Nginx can serve both dynamic & static content for longer (cache TTL can be in minutes) thus improving performance significantly. But there's a caveat to this: it's geared primarily for cPanel servers with few sites that do NOT have user-generated content in the frontend. The comments in "proxy_params_dynamic" contain everything an advanced user will need.
 
 ### Aug 30th, 2016 - v1.7.2
 
