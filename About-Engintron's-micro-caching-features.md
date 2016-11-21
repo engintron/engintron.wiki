@@ -8,4 +8,4 @@ The default micro-cache time is set to 1 second and it is highly recommended not
 
 We urge you to test a few sites and make sure everything works as expected - especially sites with user generated content such as forums or e-shops.
 
-The process to disable micro-caching is pretty easy (if for some reason you choose to do so). Login to WHM and head over to Plugins >> Engintron, then edit "default.conf". In there, add a comment (#) in front of line 30 and restart Nginx. To re-enable, just remove that comment and restart Nginx.
+The process to disable micro-caching is pretty easy (if for some reason you choose to do so). Login to WHM and head over to Plugins >> Engintron, then edit "default.conf". In there, locate the line "include proxy_params_dynamic;" and simply add a comment (#) in front of it. Then restart Nginx. To re-enable, just remove that comment and restart Nginx.
