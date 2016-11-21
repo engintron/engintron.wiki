@@ -21,12 +21,43 @@ Now, assuming you have PHP in FastCGI mode running on your WHM/cPanel (version 1
 
 Login via SSH as "root" user on your cPanel server and execute the following commands:
 
-_$ yum install make pcre-devel  
-$ pecl install channel://pecl.php.net/APCu-4.0.11_
+**In cPanel with EasyApache 3 and PHP 5.6 or lower**
+```
+$ yum install make pcre-devel
+$ pecl install channel://pecl.php.net/APCu-4.0.11
+```
 
-The first line installs some required packages. Year 2014 or later builds of cPanel should have these installed. If you run the command and the packages are already installed, nothing will happen. The second line will retrieve the latest 4.x build of APCu directly from the PECL code repositories which is compatible with (at the time of writing) the PHP versions (5.x) that ship with cPanel. APCu's v5.x is currently compatible with PHP 7.x only so don't install that until cPanel includes this PHP version too.
+**In cPanel with EasyApache 3 and PHP 7.0 or newer**
+```
+$ yum install make pcre-devel
+$ pecl install channel://pecl.php.net/APCu-5.1.7
+```
 
-Restart Apache via WHM
+**In cPanel with EasyApache 4 and PHP 5.6 or lower**
+```
+$ yum install make pcre-devel
+$ /usr/local/cpanel/3rdparty/bin/pecl install channel://pecl.php.net/APCu-4.0.11
+```
+
+**In cPanel with EasyApache 4 and PHP 7.0 or newer**
+```
+$ yum install make pcre-devel
+$ /usr/local/cpanel/3rdparty/bin/pecl install channel://pecl.php.net/APCu-5.1.7
+```
+
+Please note that if you get an errors that "[...]shtool does not exist or is not executable[...]", we need to remove the "noexec" flag from your "/tmp" folder, so execute this command:
+```
+$ mount -o remount,exec /tmp/
+$ yum install make pcre-devel
+$ /usr/local/cpanel/3rdparty/bin/pecl install channel://pecl.php.net/APCu-4.0.11
+$ mount -o remount,noexec /tmp/
+```
+
+The line "yum install make pcre-devel" installs some required packages. Year 2014 or later builds of cPanel should have these installed. If you run the command and the packages are already installed, nothing will happen.
+
+The second line will retrieve the latest build of APCu directly from the PECL code repositories which is compatible with PHP 5.2+ and 7.0+ respectively (at the time of writing).
+
+Restart Apache via WHM.
 
 ### EDIT PHP.INI
 
