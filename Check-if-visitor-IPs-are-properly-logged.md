@@ -43,6 +43,6 @@ $verdict = ($realIP==$loggedIP) ? '<h2 style="color:green;">Verdict: YES</h2>' :
 
 Upload the file on some /public_html folder in your cPanel server and visit the /ip.php page from the web.
 
-Is the verdict YES? Then you're cool.
+**Is the verdict YES?** Then you're cool.
 
-Is the verdict NO? Then the Apache module mod_remoteip was either not properly installed or your Apache's configuration file overwrote the LogFormat changes done by Engintron to assist in proper IP logging. Try re-installing Engintron to fix the problem.
+**Is the verdict NO?** Then the Apache module mod_remoteip was either not properly installed or your Apache's configuration file overwrote the LogFormat changes done by Engintron to assist in proper IP logging. Try re-installing Engintron to fix the problem.
