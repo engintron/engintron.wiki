@@ -1,9 +1,10 @@
-Create a file called **ip.php** and paste in this code:
+Create a PHP file called **ip.php** and paste in this code snippet:
 
 ```
 <?php
 $realIP = trim(file_get_contents("http://ipecho.net/plain"));
 $loggedIP = $_SERVER["REMOTE_ADDR"];
+$verdict = ($realIP==$loggedIP) ? '<h2 style="color:green;">Verdict: YES</h2>' : '<h2 style="color:red;">Verdict: NO</h2>';
 ?>
 <!doctype html>
 <html>
@@ -33,14 +34,14 @@ $loggedIP = $_SERVER["REMOTE_ADDR"];
 				<td><?php echo $loggedIP; ?></td>
 			</tr>
 		</table>
-		<h2>Verdict: <?php if($realIP===$loggedIP) echo "YES"; else echo "NO"; ?></h2>
+		<?php echo $verdict; ?>
 		<h3>Client &amp; Server Info</h3>
 		<pre><?php print_r($_SERVER); ?></pre>
 	</body>
 </html>
 ```
 
-Upload this file on some public_html folder in your cPanel server and visit the /ip.php page from the web.
+Upload the file on some /public_html folder in your cPanel server and visit the /ip.php page from the web.
 
 Is the verdict YES? Then you're cool.
 
