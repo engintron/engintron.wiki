@@ -34,6 +34,7 @@ Documents are organized in the following sections...
 
 
 ## TROUBLESHOOTING
+* [Check if visitor IPs are properly logged](https://github.com/engintron/engintron/wiki/Check-if-visitor-IPs-are-properly-logged)
 * [How to uninstall other Nginx plugins for cPanel (before installing Engintron)](https://github.com/engintron/engintron/wiki/How-to-uninstall-other-Nginx-plugins-for-cPanel-(before-installing-Engintron))
 * [Fix "localhost could not be resolved" entries in your Nginx log files](https://github.com/engintron/engintron/wiki/Fix-%22localhost-could-not-be-resolved%22-entries-in-your-Nginx-log-files)
 * [Fix "110: Connection timed out" errors appearing in Nginx logs](https://github.com/engintron/engintron/wiki/Fix-%22110:-Connection-timed-out%22-errors-appearing-in-Nginx-logs)
