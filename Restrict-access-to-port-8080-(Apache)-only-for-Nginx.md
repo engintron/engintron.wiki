@@ -1,4 +1,4 @@
-_(originally posted by Engintron user [@speegs](https://github.com/speegs))_
+_(originally posted by Engintron user [@speegs](https://github.com/speegs) in Engintron's Issues)_
 
 To restrict access to port 8080 (Apache) only for Nginx, follow these steps:
 
