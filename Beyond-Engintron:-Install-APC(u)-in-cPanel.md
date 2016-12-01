@@ -21,7 +21,7 @@ Now, assuming you have PHP in FastCGI mode running on your WHM/cPanel (version 1
 
 Login via SSH as "root" user on your cPanel server and execute the following commands:
 
-**In cPanel with EasyApache 3 and PHP 5.6 or lower**
+**In cPanel with EasyApache 3 and PHP 5.6 or older**
 ```
 $ yum install make pcre-devel
 $ pecl install channel://pecl.php.net/APCu-4.0.11
@@ -33,7 +33,7 @@ $ yum install make pcre-devel
 $ pecl install channel://pecl.php.net/APCu-5.1.7
 ```
 
-**In cPanel with EasyApache 4 and PHP 5.6 or lower**
+**In cPanel with EasyApache 4 and PHP 5.6 or older**
 ```
 $ yum install make pcre-devel
 $ /usr/local/cpanel/3rdparty/bin/pecl install channel://pecl.php.net/APCu-4.0.11
