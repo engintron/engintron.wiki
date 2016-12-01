@@ -61,15 +61,26 @@ Restart Apache via WHM.
 
 ### EDIT PHP.INI
 
-Now edit the master php.ini file of the server - usually located in /usr/local/lib/php.ini - to add a couple of configuration options for APCu. Open the file (either with some editor like Coda or via "nano" or "vim") and append these lines at the very bottom of the php.ini file:
+Now edit the master php.ini file of the server to add a couple of configuration options for APCu. Edit the php.ini file via Engintron or by using a CLI text editor like Nano or Vim and append these lines at the very bottom of the file:
 
+
+For EasyApache3, "php.ini" is usually located in /usr/local/lib/php.ini:
 ```
-[apcu]  
-apc.enabled = 1  
+[apcu]
+apc.enabled = 1
 apc.shm_size = 128M
 ```
 
-The second line will create a memory pool of 128MBs of cache available from the system to APCu. If you have lots of sites that will use APCu for caching, adjust accordingly.
+For EasyApache4, "php.ini" is located in /opt/cpanel/ea-phpXX/root/etc/php.ini (substitute XX with your main PHP version), copy the snippet below...
+```
+[apcu]
+extension=/usr/local/cpanel/3rdparty/php/PHP_VERSION/lib/extensions/no-debug-non-zts-YYYYMMDD/apcu.so
+apc.enabled = 1
+apc.shm_size = 128M
+```
+...and update PHP_VERSION to 55, 56 or 70 etc. (depending on your main compiled PHP version) and also "no-debug-non-zts-YYYYMMDD" with the actual directory including the apcu.so binary file, e.g. "no-debug-non-zts-20131226" if you use PHP 5.6.
+
+The last line in these config blocks will create a memory pool of 128MBs of cache available from the system to APCu. If you have lots of sites that will use APCu for caching, adjust accordingly.
 
 Restart Apache via WHM.
 
