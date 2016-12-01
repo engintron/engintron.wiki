@@ -63,9 +63,11 @@ Restart Apache via WHM.
 
 Now edit the master php.ini file of the server - usually located in /usr/local/lib/php.ini - to add a couple of configuration options for APCu. Open the file (either with some editor like Coda or via "nano" or "vim") and append these lines at the very bottom of the php.ini file:
 
+```
 [apcu]  
 apc.enabled = 1  
 apc.shm_size = 128M
+```
 
 The second line will create a memory pool of 128MBs of cache available from the system to APCu. If you have lots of sites that will use APCu for caching, adjust accordingly.
 
