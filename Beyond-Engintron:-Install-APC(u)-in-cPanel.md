@@ -78,9 +78,12 @@ extension=/usr/local/cpanel/3rdparty/php/PHP_VERSION/lib/extensions/no-debug-non
 apc.enabled = 1
 apc.shm_size = 128M
 ```
-...and update PHP_VERSION to 55, 56 or 70 etc. (depending on your main compiled PHP version) and also "no-debug-non-zts-YYYYMMDD" with the actual directory including the apcu.so binary file, e.g. "no-debug-non-zts-20131226" if you use PHP 5.6.
+...and update PHP_VERSION to 55, 56 or 70 etc. (depending on your main compiled PHP version) and also "no-debug-non-zts-YYYYMMDD" with the actual directory including the apcu.so binary file, e.g. "no-debug-non-zts-20131226" if you use PHP 5.6. To find that directory, simply search for apcu.so like so:
+```
+$ find /usr/local/cpanel/3rdparty/php/ -name "apcu.so"
+```
 
-The last line in these config blocks will create a memory pool of 128MBs of cache available from the system to APCu. If you have lots of sites that will use APCu for caching, adjust accordingly.
+The last line in the [apcu] config blocks will create a memory pool of 128MBs of cache available from the system to APCu. If you have lots of sites that will use APCu for caching, adjust accordingly.
 
 Restart Apache via WHM.
 
