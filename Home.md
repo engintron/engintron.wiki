@@ -8,6 +8,7 @@ Documents are organized in the following sections...
 
 ## GENERAL
 * [Preface](https://github.com/engintron/engintron/wiki/01.-Preface)
+* [Requirements](https://github.com/engintron/engintron/wiki/Requirements)
 * [Installation (and updates)](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates))
 * [Uninstalling](https://github.com/engintron/engintron/wiki/03.-Uninstalling)
 * [Using Engintron](https://github.com/engintron/engintron/wiki/04.-Using-Engintron)
