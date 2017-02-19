@@ -4,6 +4,9 @@ A. Version 1.5 (and newer releases) which was made available in the early days o
 Q. **How do I get started?**  
 A. Installation is pretty straightforward as you may have read above already. There is however extensive documentation available in the wiki: https://github.com/engintron/engintron/wiki - we even include general optimization guides for your cPanel server!
 
+Q. **Any requirements I should be aware of before installing Engintron?**  
+A. Yeap, there are a few. Have a look here: https://github.com/engintron/engintron/wiki/Requirements
+
 Q. **Engintron is awesome! But I have a problem or I want to report a bug! Where do I do that?**  
 A. The "Issues" section here on GitHub - https://github.com/engintron/engintron/issues - is the right place to report bugs or request for help. We will eventually offer a dedicated support forum when we launch the new Engintron website in Q1 2016.
 
