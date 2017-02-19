@@ -1,5 +1,13 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Feb 17th, 2017 - v1.8.0
+* Finally addressed the elephant in the room. Engintron now **fully** supports both HTTP and HTTPS traffic. Additionally HTTP/2 is enabled by default. It's important that domains already have an issued TLS/SSL certificate via cPanel. With the option to issue free such certificates from within cPanel (AutoSSL feature) there's no cost reason not have any domain without a TLS/SSL certificate. It's important to note that since Nginx now binds to both ports 80 & 443, if you have CSF or any other firewall installed, you must allow ports 8080 and 8443 respectively which now bind to Apache.
+* HSTS (HTTP Strict Transport Security) is not enabled by default in order to allow a smooth transition from HTTP to HTTPS. This is a practical decision as many hosting companies may update Engintron to support HTTPS, however the actual sites may still contain static assets with mixed HTTP and HTTPS sources. This will cause these sites to appear "visually broken" in most browsers as static assets loaded from HTTP will be blocked by default. So this is best left to the server admin to decide. The related HSTS header is commented by default in "proxy_params_common" which you can comment out to enable. Just remember that if you enable HSTS and change your mind, any visitors that requested sites from your HSTS enabled server(s) will cache the existence of that header and continue to request the HTTPS version of sites hosted there for at least a day, EVEN if you comment again the header and restart Apache & Nginx.
+* Added option to monitor both HTTP (port 80) and HTTPS (port 443) traffic in the Engintron WHM App.
+* Fixed a minor visual bug in the Engintron WHM app.
+* Updated main nginx.conf configuration.
+* Improved HTTP header handling overall for more efficient caching and overall static asset serving.
+
 ### Nov 19th, 2016 - v1.7.3
 
 * Engintron will now install as a cPanel registered app (previously it was just switching the related option in cPanel off - sorry for that folks!).
