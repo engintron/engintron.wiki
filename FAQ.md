@@ -16,6 +16,9 @@ A. Nginx is both reliable and secure. In fact, it can even be used to mitigate a
 Q. **How does Engintron (and Nginx) handle HTTPS traffic?**  
 A. As of version 1.8.0, Engintron fully supports passing both HTTP & HTTPS traffic through Nginx entirely.
 
+Q. **I have a firewall like CSF on my cPanel server. Should I open up any additional ports?**  
+A. Yes please. Make sure ports 8080 and 8443 are enabled in your firewall.
+
 Q. **Will it work with CloudFlare?**  
 A. Why yes of course! However you do need to adjust your "custom_rules" Nginx configuration file a bit. When you edit this file via WHM, you'll notice there are comments in place for the procedure, so rest assured you got everything you need there. To briefly explain the process, you need to set your server's shared (main) IP and/or any additional dedicated IPs matching certain domains (everything is documented with examples in there). If you can't see visitor IPs in your Apache logs, you'll also need to execute a single line command via the terminal as root user (also documented in this file). As a sidenote, let me add that if you use CloudFlare for all your cPanel domains, you can essentially have HTTPS traffic for all your domains by switching CloudFlare's "Crypto" settings to "Flexible SSL". This way, CloudFlare's servers will proxy your HTTPS traffic to your server's HTTP port (Nginx). In other words, you get to have both amazing serving capacity and SSL/TLS support at the same time.
 
