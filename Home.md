@@ -23,7 +23,7 @@ Documents are organized in the following sections...
 * [Engintron & the "Custom Rules" file (for Nginx)](https://github.com/engintron/engintron/wiki/Engintron-&-the-%22Custom-Rules%22-file-(for-Nginx))
 * [Engintron & CloudFlare](https://github.com/engintron/engintron/wiki/Engintron-&-CloudFlare)
 * [Engintron & (under development) domains that don't yet resolve (point) to your cPanel server](https://github.com/engintron/engintron/wiki/Engintron-&-(under-development)-domains-that-don't-yet-resolve-(point)-to-your-cPanel-server)
-* [Restrict access to port 8080 (Apache) only for Nginx](https://github.com/engintron/engintron/wiki/Restrict-access-to-port-8080-(Apache)-only-for-Nginx)
+* [Restrict access to ports 8080 & 8443 used by Apache only for Nginx](https://github.com/engintron/engintron/wiki/Restrict-access-to-ports-8080-&-8443-used-by-Apache-only-for-Nginx)
 
 ## BEYOND ENGINTRON - OPTIMIZATION GUIDES
 * [cPanel WHM initial optimal setup](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-cPanel-WHM-initial-optimal-setup)
