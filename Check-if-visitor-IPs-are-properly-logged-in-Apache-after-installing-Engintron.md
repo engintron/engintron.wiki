@@ -4,7 +4,7 @@ Create a PHP file called **ip.php** and paste in this code snippet:
 <?php
 $realIP = trim(file_get_contents("http://ipecho.net/plain"));
 $loggedIP = $_SERVER["REMOTE_ADDR"];
-$verdict = ($realIP==$loggedIP) ? '<h2 style="color:green;">Verdict: YES</h2>' : '<h2 style="color:red;">Verdict: NO</h2>';
+$verdict = ($realIP!=$loggedIP) ? '<h2 style="color:green;">Verdict: YES</h2>' : '<h2 style="color:red;">Verdict: NO</h2>';
 ?>
 <!doctype html>
 <html>
