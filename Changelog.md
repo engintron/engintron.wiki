@@ -1,5 +1,17 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Mar 1st, 2017 - v1.8.1
+* Improved the HTTPS block generator in Nginx
+* Added new Apache related utilities in the Engintron WHM app
+* Fixed the "save" functionality in file editing to always save a file with LF line endings. This fixes broken cron jobs defined in /etc/crontab if you opened that file via the Engintron WHM app and saved the file (whether you actually edited the file or not). If you DID edit that file, just open it again and simply save it. It will fix line endings in /etc/crontab and any cron jobs in there will resume (including the cron job to generate the HTTPS blocks in Nginx).
+* Improved the installer to force-restart Apache after the installation/update of Engintron, as Apache could "hang" and cause 502 errors in Nginx (and thus broken sites).
+* Fixed OCSP stapling activation only for domains that support it.
+* You can now edit /etc/nginx/common_https.conf if you wish to do so :)
+* MySQL status page check fix to support both MySQL and MariaDB
+* Tweaked the HTTPS block generator script to possibly bypass open_basedir restrictions
+* Other minor fixes & improvements
+IMPORTANT: After you upgrade to v1.8.1, if for some reason you get 502 errors in Nginx, please restart Apache either from the Engintron WHM app or via WHM's built-in controls.
+
 ### Feb 17th, 2017 - v1.8.0
 * Finally addressed the elephant in the room. Engintron now **fully** supports both HTTP and HTTPS traffic. Additionally HTTP/2 is enabled by default. It's important that domains already have an issued TLS/SSL certificate via cPanel. With the option to issue free such certificates from within cPanel (AutoSSL feature) there's no cost reason not have any domain without a TLS/SSL certificate. It's important to note that since Nginx now binds to both ports 80 & 443, if you have CSF or any other firewall installed, you must allow ports 8080 and 8443 respectively which now bind to Apache.
 * HSTS (HTTP Strict Transport Security) is not enabled by default in order to allow a smooth transition from HTTP to HTTPS. This is a practical decision as many hosting companies may update Engintron to support HTTPS, however the actual sites may still contain static assets with mixed HTTP and HTTPS sources. This will cause these sites to appear "visually broken" in most browsers as static assets loaded from HTTP will be blocked by default. So this is best left to the server admin to decide. The related HSTS header is commented by default in "proxy_params_common" which you can comment out to enable. Just remember that if you enable HSTS and change your mind, any visitors that requested sites from your HSTS enabled server(s) will cache the existence of that header and continue to request the HTTPS version of sites hosted there for at least a day, EVEN if you comment again the header and restart Apache & Nginx.
