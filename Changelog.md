@@ -1,5 +1,11 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Mar 2nd, 2017 - v1.8.2
+* Added Nginx monitoring in the TailWatch chkservd driver. If Nginx fails for some reason, the TailWatch will attempt an automated restart. This addresses a related issue reported by some users.
+* Improved how IP forwarding is done from Nginx to Apache.
+* Added option in the Engintron WHM app to restore Nginx IP forwarding in Apache. Previously you had to re-install Engintron entirely. This new method is much faster.
+IMPORTANT: After you upgrade to v1.8.2, if for some reason you get 502 errors in Nginx, please restart Apache either from the Engintron WHM app or via WHM's built-in controls.
+
 ### Mar 1st, 2017 - v1.8.1
 * Improved the HTTPS block generator in Nginx
 * Added new Apache related utilities in the Engintron WHM app
