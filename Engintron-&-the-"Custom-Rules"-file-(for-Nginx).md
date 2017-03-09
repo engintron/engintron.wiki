@@ -13,7 +13,9 @@ Below we cover a few use cases for such custom rules in Nginx. Remember that you
 
 ## FOR USE WITH CLOUDFLARE
 
-a) If your server has a single shared IP ONLY and you wish to use CloudFlare for any (or all) of your sites you will have to specify this shared IP address below otherwise you'll get errors from CloudFlare. This change will simply tell Nginx to skip DNS resolving and simply forward traffic to the shared IP. Uncomment the following line if all your sites on the shared (main) IP of your server are on CloudFlare:
+a) If your server has a single shared IP ONLY and you wish to use CloudFlare for any (or all) of your sites you will have to specify this shared IP address below otherwise you'll get errors from CloudFlare. This change will simply tell Nginx to skip DNS resolving and simply forward traffic to the shared IP.
+
+Within your "Custom Rules" file, add the following line if all your sites on the shared (main) IP of your server are on CloudFlare:
 ```
 set $PROXY_DOMAIN_OR_IP "XXX.XXX.XXX.XXX"; # Use your cPanel's shared IP address here
 ```
@@ -22,7 +24,7 @@ b) If you utilize CloudFlare on a cPanel server with BOTH a shared IP and dedica
 
 c) It is possible to force-redirect all your domains on CloudFlare to HTTPS if you have SSL enabled in CloudFlare's "Crypto" settings page. Make sure you use "Flexible SSL" there so CloudFlare proxies traffic from HTTPS to Nginx's HTTP port (80). This way you can utilize Nginx's caching & performance benefits to the fullest. If you use "Strict SSL" in CloudFlare's "Crypto" settings page, then CloudFlare will proxy all HTTPS requests to your Apache's HTTPS port (443) and therefore you will miss any benefits from Nginx's caching & overall performance features.
 
-To redirect to HTTPS, simply remove ONLY the FIRST # character from each line of the following block and make sure you set the domains you DO NOT want to automatically redirect to HTTPS.
+To redirect to HTTPS, simply specify a block similar to the one below and make sure you set the domains you DO NOT want to automatically redirect to HTTPS. Needless to say, please replace with actual domains of course.
 ```
 # Protocol redirect handling when using CloudFlare [start]
 set $redirToSSL "";
@@ -51,7 +53,7 @@ By default, Nginx will redirect requests to the right domain IP by using DNS res
 
 To specify the domain IP in such cases, simply enter a domain or subdomain in an "if" block (as shown below) and inside that block set the appropriate shared or dedicated IP to point to.
 
-To specify the IP for a domain simply uncomment the following 3 lines and make sure you replace example.com with your actual domain or subdomain and also replace XXX.XXX.XXX.XXX with the actual IP assigned to that domain. To specify the IP for more domains, simply copy that "if" block (per domain) and change accordingly.
+To specify the IP for a domain simply add the following 3 lines and make sure you replace example.com with your actual domain or subdomain and also replace XXX.XXX.XXX.XXX with the actual IP assigned to that domain. To specify the IP for more domains, simply copy that "if" block (per domain) and change accordingly.
 ```
 if ($host ~ "example.com") {
     set $PROXY_DOMAIN_OR_IP "XXX.XXX.XXX.XXX";
