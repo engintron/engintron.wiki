@@ -25,7 +25,7 @@ set $PROXY_DOMAIN_OR_IP "XXX.XXX.XXX.XXX"; # Use your cPanel's shared IP address
 
 b) If you utilize CloudFlare on a cPanel server with BOTH a shared IP and dedicated IPs for domains, you will have to set the IP ONLY for each such domain at the "WHEN TO SPECIFY A DOMAIN IP" section lower in this file.
 
-c) It is possible to force-redirect all your domains on CloudFlare to HTTPS if you have SSL enabled in CloudFlare's "Crypto" settings page. Make sure you use "Flexible SSL" there so CloudFlare proxies traffic from HTTPS to Nginx's HTTP port (80). This way you'll also be able to serve sites with no actual TLS/SSL certificate installed on the server, as long as they exist in CloudFlare and have CloudFlare's shared TLS/SSL certificate enabled there. To redirect to HTTPS, simply specify a block similar to the one below and make sure you set the domains you DO NOT want to automatically redirect to HTTPS.
+c) It is possible to force-redirect all your domains on CloudFlare to HTTPS if you have TLS/SSL enabled in CloudFlare's "Crypto" settings page. Make sure you use "Flexible SSL" there so CloudFlare proxies traffic from HTTPS to Nginx's HTTP port (80). This way you'll also be able to serve sites over HTTPS with no actual TLS/SSL certificate installed on the server, as long as they exist in CloudFlare and have CloudFlare's shared TLS/SSL certificate enabled there. To redirect to HTTPS, simply specify a block similar to the one below and make sure you set the domains you DO NOT want to automatically redirect to HTTPS.
 ```
 # Protocol redirect handling when using CloudFlare [start]
 set $redirToSSL "";
