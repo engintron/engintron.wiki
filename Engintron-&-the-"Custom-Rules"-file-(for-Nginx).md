@@ -1,11 +1,14 @@
 Engintron ships with a "Custom Rules" configuration file to allow you to set (you guessed right) your own custom Nginx rules.
 
 Some examples include:
-- HTTP to HTTPS redirect when using CloudFlare
-- Setting up domains with dedicated IPs on the system
+- HTTP to HTTPS redirects when using CloudFlare
+- Specifying domains with dedicated IPs on the system
 - Any other global rule (redirect or process)
+- Cache exclusions per domain, subdomain or even directory
 
-Below we cover 2 specific (popular) use cases for such custom rules in Nginx. Remember that you should edit the "Custom Rules" file via Engintron's WHM app.
+The "Custom Rules" file is constantly updated with every release of Engintron to include new examples of what's possible. Be sure to check it our here: https://github.com/engintron/engintron/blob/master/nginx/custom_rules
+
+Below we cover a few use cases for such custom rules in Nginx. Remember that you should edit the "Custom Rules" file via Engintron's WHM app. Engintron will NEVER overwrite that file and it will always allow you to peak at the default rules in case you wish to see what's been added/enabled or in case you mess up and wish to revert changes.
 
 
 ## FOR USE WITH CLOUDFLARE
