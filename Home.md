@@ -19,8 +19,8 @@ Documents are organized in the following sections...
 
 ## ADDITIONAL INFO, SETUP & GOTCHAS
 * [About Engintron's micro caching features](https://github.com/engintron/engintron/wiki/About-Engintron's-micro-caching-features)
-* [Excluding specific domains or domain paths from micro caching](https://github.com/engintron/engintron/wiki/Excluding-specific-domains-or-domain-paths-from-micro-caching)
 * [Engintron & the "Custom Rules" file (for Nginx)](https://github.com/engintron/engintron/wiki/Engintron-&-the-%22Custom-Rules%22-file-(for-Nginx))
+* [Excluding specific domains or domain paths from micro caching](https://github.com/engintron/engintron/wiki/Excluding-specific-domains-or-domain-paths-from-micro-caching)
 * [Engintron & CloudFlare](https://github.com/engintron/engintron/wiki/Engintron-&-CloudFlare)
 * [Engintron & (under development) domains that don't yet resolve (point) to your cPanel server](https://github.com/engintron/engintron/wiki/Engintron-&-(under-development)-domains-that-don't-yet-resolve-(point)-to-your-cPanel-server)
 * [Restrict access to ports 8080 & 8443 used by Apache only for Nginx](https://github.com/engintron/engintron/wiki/Restrict-access-to-ports-8080-&-8443-used-by-Apache-only-for-Nginx)
