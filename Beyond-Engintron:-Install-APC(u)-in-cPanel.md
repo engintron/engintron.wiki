@@ -1,5 +1,7 @@
 _(Originally published in http://www.joomlaworks.net/blog/item/153-install-apc-apcu-on-a-whm-cpanel-server)_
 
+**[Updated on March 29th, 2017]**
+
 If you run a popular Joomla (or WordPress, Drupal or any other PHP based CMS) website on either a dedicated server or VPS running WHM/cPanel, chance is you may have stumbled upon performance issues at some point.
 
 Although improving Joomla's or WordPress' performance is a task that requires in-depth analysis, I thought I'd just write a couple of words on improving one aspect of your site's performance quickly and efficiently: PHP execution by using the APC or APCu opcode caching modules. Keep in mind that APC is compatible with PHP up to version 5.3.x. APCu replaces APC for PHP versions 5.4.x or newer and it's currently under active development.
@@ -17,7 +19,7 @@ Don't bother trying to install APCu via cPanel's PECL modules installer. It's ju
 Now, assuming you have PHP in FastCGI mode running on your WHM/cPanel (version 11.48+) based server, here are the steps to install APCu on your server:
 
 ## APCu in cPanel with EasyApache 4
-a) Make sure Engintron is installed. If you installed it before March 28th, 2017, simply update it.
+a) Make sure Engintron is installed. If you installed it before March 29th, 2017, simply update it.
 b) Execute this command:
 ```
 $ chmod +x /usr/local/src/engintron/utilities/install_apcu_in_cpanel_ea4.sh
