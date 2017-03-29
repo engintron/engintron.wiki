@@ -16,6 +16,28 @@ Don't bother trying to install APCu via cPanel's PECL modules installer. It's ju
 
 Now, assuming you have PHP in FastCGI mode running on your WHM/cPanel (version 11.48+) based server, here are the steps to install APCu on your server:
 
+## APCu in cPanel with EasyApache 4
+a) Make sure Engintron is installed. If you installed it before March 28th, 2017, simply update it.
+b) Execute this command:
+```
+$ chmod +x /usr/local/src/engintron/utilities/install_apcu_in_cpanel_ea4.sh
+$ /usr/local/src/engintron/utilities/install_apcu_in_cpanel_ea4.sh
+```
+
+Done.
+
+The above command will install and configure APCu auto-magically with a 128 MB cache size. If you wish to use another cache size value, simply pass on the new value as a parameter to the script. So if you wanted to use a 64 MB cache size for APCu, you would do:
+```
+$ chmod +x /usr/local/src/engintron/utilities/install_apcu_in_cpanel_ea4.sh
+$ /usr/local/src/engintron/utilities/install_apcu_in_cpanel_ea4.sh 64M
+```
+
+Note that you define MBs with just an M right after the number. So 64 MBs is 64M, 128 MBs is 128M and so on.
+
+If you rebuild your cPanel's LAMP stack with EasyApache, you may need to re-install APCu so just do the process above again.
+
+## APCu in cPanel with EasyApache 3
+The process in EasyApache 3 involves the following steps to take.
 
 ### 1. INSTALL PACKAGES
 
@@ -31,26 +53,6 @@ $ pecl install channel://pecl.php.net/APCu-4.0.11
 ```
 $ yum install make pcre-devel
 $ pecl install channel://pecl.php.net/APCu-5.1.7
-```
-
-**In cPanel with EasyApache 4 and PHP 5.6 or older**
-```
-$ yum install make pcre-devel
-$ /usr/local/cpanel/3rdparty/bin/pecl install channel://pecl.php.net/APCu-4.0.11
-```
-
-**In cPanel with EasyApache 4 and PHP 7.0 or newer**
-```
-$ yum install make pcre-devel
-$ /usr/local/cpanel/3rdparty/bin/pecl install channel://pecl.php.net/APCu-5.1.7
-```
-
-Please note that if you get an errors that "[...]shtool does not exist or is not executable[...]", we need to remove the "noexec" flag from your "/tmp" folder, so execute this command:
-```
-$ mount -o remount,exec /tmp/
-$ yum install make pcre-devel
-$ /usr/local/cpanel/3rdparty/bin/pecl install channel://pecl.php.net/APCu-4.0.11
-$ mount -o remount,noexec /tmp/
 ```
 
 The line "yum install make pcre-devel" installs some required packages. Year 2014 or later builds of cPanel should have these installed. If you run the command and the packages are already installed, nothing will happen.
@@ -69,18 +71,6 @@ For EasyApache3, "php.ini" is usually located in /usr/local/lib/php.ini:
 [apcu]
 apc.enabled = 1
 apc.shm_size = 128M
-```
-
-For EasyApache4, "php.ini" is located in /opt/cpanel/ea-phpXX/root/etc/php.ini (substitute XX with your main PHP version), copy the snippet below...
-```
-[apcu]
-extension=/usr/local/cpanel/3rdparty/php/PHP_VERSION/lib/extensions/no-debug-non-zts-YYYYMMDD/apcu.so
-apc.enabled = 1
-apc.shm_size = 128M
-```
-...and update PHP_VERSION to 55, 56 or 70 etc. (depending on your main compiled PHP version) and also "no-debug-non-zts-YYYYMMDD" with the actual directory including the apcu.so binary file, e.g. "no-debug-non-zts-20131226" if you use PHP 5.6. To find that directory, simply search for apcu.so like so:
-```
-$ find /usr/local/cpanel/3rdparty/php/ -name "apcu.so"
 ```
 
 The last line in the [apcu] config blocks will create a memory pool of 128MBs of cache available from the system to APCu. If you have lots of sites that will use APCu for caching, adjust accordingly.
