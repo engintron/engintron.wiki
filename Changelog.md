@@ -1,5 +1,11 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Apr 12th, 2017 - v1.8.3
+* Updated the UI to support UI changes in WHM since cPanel v64. This is more of a temporary solution until the WHM header is fully replicated inside Engintron's WHM app.
+* Disabled OCSP stapling by default (parameters left with comments) as it caused issues for some servers.
+* Added back references to IPv6 in all "listen" parameters in Nginx config files.
+* Removed `add_header Vary "Accept-Encoding";` from proxy_params_static as it should not be used for all static files. Filetypes such as CSS, JS etc. will continue to carry this header when served to end-users.
+
 ### Mar 2nd, 2017 - v1.8.2
 * Added Nginx monitoring in the TailWatch chkservd driver. If Nginx fails for some reason, the TailWatch will attempt an automated restart. This addresses a related issue reported by some users.
 * Improved how IP forwarding is done from Nginx to Apache.
