@@ -15,7 +15,9 @@ service nginx restart
 ```
 
 Or in line (for simplicity):
-`mkdir -p /var/engintron/tmp; chown -R nginx:nginx /var/engintron/tmp; sed -i "s:/tmp:/var/engintron/tmp:" /etc/nginx.conf; sed -i "s:find /tmp:find /var/engintron/tmp:" /engintron.sh; nginx -t; service nginx restart`
+```
+mkdir -p /var/engintron/tmp; chown -R nginx:nginx /var/engintron/tmp; sed -i "s:/tmp:/var/engintron/tmp:" /etc/nginx.conf; sed -i "s:find /tmp:find /var/engintron/tmp:" /engintron.sh; nginx -t; service nginx restart
+```
 
 The above command changes the root location of Nginx's cache & temp files from /tmp to /var/engintron/tmp.
 
