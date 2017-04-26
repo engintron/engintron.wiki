@@ -1,6 +1,6 @@
 If your /tmp directory is filling up daily with Nginx cache & temp files, you can add a cron job to purge these files daily.
 
-Edit /etc/crontab and add this at the bottom of the file:
+Edit **/etc/crontab** and add this at the bottom of the file:
 
 ```
 0 2 * * * root "/engintron.sh purgecache" >> /dev/null 2>&1
