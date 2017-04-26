@@ -46,6 +46,6 @@ Documents are organized in the following sections...
 * [3rd party scripts for Engintron](https://github.com/engintron/engintron/wiki/3rd-party-scripts-for-Engintron)
 
 ==
--- Thank you for using Engintron!
+_Thank you for using Engintron!_
 
 _(updated November 2016)_
