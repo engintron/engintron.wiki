@@ -26,6 +26,7 @@ Documents are organized in the following sections...
 * [Restrict access to ports 8080 & 8443 used by Apache only for Nginx](https://github.com/engintron/engintron/wiki/Restrict-access-to-ports-8080-&-8443-used-by-Apache-only-for-Nginx)
 * [Change the location of Nginx cache & temp files](https://github.com/engintron/engintron/wiki/Change-the-location-of-Nginx-cache-&-temp-files)
 * [Cron job to purge Nginx cache & temp files](https://github.com/engintron/engintron/wiki/Cron-job-to-purge-Nginx-cache-&-temp-files)
+* [SSL certificate considerations with cPanel's AutoSSL](https://github.com/engintron/engintron/wiki/SSL-certificate-considerations-with-cPanel's-AutoSSL)
 
 ## BEYOND ENGINTRON - OPTIMIZATION GUIDES
 * [cPanel WHM initial optimal setup](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-cPanel-WHM-initial-optimal-setup)
