@@ -1,5 +1,9 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Jun 29th, 2017 - v1.8.4
+* Updated Apache's LogFormat to remove the hostname reference. This should resolve any issues with AWStats not reading Apache's logs properly
+* Engintron will now flush Nginx's caches and temp files whenever a change is detected in Apache's configuration (and consequently Nginx recreates its vhosts for HTTPS traffic). This resolves issues with newly issued or updated certificates not being reflected in HTTPS traffic served by Nginx.
+
 ### Apr 12th, 2017 - v1.8.3
 * Updated the UI to support UI changes in WHM since cPanel v64. This is more of a temporary solution until the WHM header is fully replicated inside Engintron's WHM app.
 * Disabled OCSP stapling by default (parameters left with comments) as it caused issues for some servers.
