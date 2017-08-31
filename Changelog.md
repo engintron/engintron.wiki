@@ -1,5 +1,13 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Aug 31st, 2017 - v1.8.5
+* Added proper ACL checks for resellers to the Engintron WHM app.
+* Change how owner permissions are repaired (to cover hidden files as well) in the Engintron CLI - explore with `./engintron.sh -h` in the terminal as root user.
+* Improve the APCu installation process by removing garbage apcu.so entries in cPanel's config files for each PHP version.
+* Fixed minor CSS issue in the Engintron WHM app.
+
+_Please note that changes in cPanel v66+ have resulted in Engintron opening in a new window and not wrapped within cPanel's WHM UI. The next Engintron release (v1.9.0) coming early September will address this issue by launching Engintron within the WHM UI and also having it display in a mobile-friendly way, in-line with cPanel's WHM UI changes._
+
 ### Jun 29th, 2017 - v1.8.4
 * Updated Apache's LogFormat to remove the hostname reference. This should resolve any issues with AWStats not reading Apache's logs properly
 * Engintron will now flush Nginx's caches and temp files whenever a change is detected in Apache's configuration (and consequently Nginx recreates its vhosts for HTTPS traffic). This resolves issues with newly issued or updated certificates not being reflected in HTTPS traffic served by Nginx.
