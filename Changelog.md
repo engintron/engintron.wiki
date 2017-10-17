@@ -1,5 +1,9 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Oct 17th, 2017 - v1.8.6
+* Bug fix: Use multiple ServerAlias references originating from Apache's httpd.conf into Nginx
+* Use new cPanel v68 "combined" certificate files as referenced directly in Apache's httpd.conf
+
 ### Aug 31st, 2017 - v1.8.5
 * Added proper ACL checks for resellers to the Engintron WHM app.
 * Change how owner permissions are repaired (to cover hidden files as well) in the Engintron CLI - explore with `./engintron.sh -h` in the terminal as root user.
