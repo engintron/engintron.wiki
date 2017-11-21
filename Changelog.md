@@ -1,5 +1,12 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Nov 21st, 2017 - v1.8.7
+* Updated the way Nginx's HTTPS vhosts are regenerated when Apache's configuration is updated. Additionally, a log file of the last restart of Nginx & Apache is created at `/etc/nginx/utilities/https_vhosts.log` with a timestamp at the top of the file.
+* Updated Apache httpd.conf path check (to cover different installations reported by users) and increased the interval time for checking when that file changes from 10 to 15 secs per minute to allow less powerful servers to have time to generate both their Apache and Nginx configurations in time. That interval can also be manually changed to a higher value if required. See the top of the file `/etc/nginx/utilities/https_vhosts.sh` and adjust accordingly. Until there's a permanent configuration option for this, you'll have to manually update your custom interval time whenever you update Engintron.
+* Updated cache exclusions for the latest release (v4) of IPS (Invision Community). Sites using that version will have dynamic caching entirely off.
+* Added "proxy_hide_header Upgrade;" to resolve certificate issues on desktop Safari as originally referenced here: https://trac.nginx.org/nginx/ticket/915
+* Updated CloudFlare IP pool in `/etc/nginx/nginx.conf`.
+
 ### Oct 17th, 2017 - v1.8.6
 * Bug fix: Use multiple ServerAlias references originating from Apache's httpd.conf into Nginx
 * Use new cPanel v68 "combined" certificate files as referenced directly in Apache's httpd.conf
