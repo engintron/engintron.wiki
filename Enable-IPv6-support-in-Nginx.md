@@ -12,7 +12,9 @@ So, in order to avoid such errors, IPv6 support is commented out in 3 places in 
 
 First off, check that your server supports IPv6 connectivity (in a terminal, connected as root user).
 
-`test -f /proc/net/if_inet6 && echo "IPv6 supported" || echo "IPv6 not supported"`
+```
+test -f /proc/net/if_inet6 && echo "IPv6 supported" || echo "IPv6 not supported"
+```
 
 If the result to the above is "IPv6 supported", you're good to go.
 
@@ -20,40 +22,64 @@ Now, modify the following 3 files in Nginx/Engintron:
 
 ### a) /etc/nginx/nginx.conf
 Let's enable using IPv6 resolvers first. 
-```#resolver                      8.8.8.8 8.8.4.4 [2001:4860:4860::8888] [2001:4860:4860::8844];```
+```
+#resolver                      8.8.8.8 8.8.4.4 [2001:4860:4860::8888] [2001:4860:4860::8844];
+```
 to this:
-```resolver                      8.8.8.8 8.8.4.4 [2001:4860:4860::8888] [2001:4860:4860::8844];```
+```
+resolver                      8.8.8.8 8.8.4.4 [2001:4860:4860::8888] [2001:4860:4860::8844];
+```
 
 and below that, change this:
-```resolver                       8.8.8.8 8.8.4.4;```
+```
+resolver                       8.8.8.8 8.8.4.4;
+```
 to this:
-```#resolver                       8.8.8.8 8.8.4.4;```
+```
+#resolver                       8.8.8.8 8.8.4.4;
+```
 
 ### b) /etc/nginx/conf.d/default.conf
 This is the main definition file for all HTTP traffic (on port 80). Around line 13, change this:
-```#listen [::]:80 default_server;```
+```
+#listen [::]:80 default_server;
+```
 to this:
-```listen [::]:80 default_server;```
+```
+listen [::]:80 default_server;
+```
 
 ### c) /etc/nginx/utilities/https_vhosts.php
 This is the file that generates the Nginx definition files for all HTTPS traffic (port 443). Around line 45, change this:
-```#listen [::]:'.NGINX_HTTPS_PORT.' ssl http2 default_server;```
+```
+#listen [::]:'.NGINX_HTTPS_PORT.' ssl http2 default_server;
+```
 to this:
-```listen [::]:'.NGINX_HTTPS_PORT.' ssl http2 default_server;```
+```
+listen [::]:'.NGINX_HTTPS_PORT.' ssl http2 default_server;
+```
 
 and at around line 128, change this:
-```#listen [::]:'.NGINX_HTTPS_PORT.' ssl http2;```
+```
+#listen [::]:'.NGINX_HTTPS_PORT.' ssl http2;
+```
 to this:
-```listen [::]:'.NGINX_HTTPS_PORT.' ssl http2;```
+```
+listen [::]:'.NGINX_HTTPS_PORT.' ssl http2;
+```
 
 To force the regeneration of all Nginx HTTPS vhosts, delete the related file (and it will be automatically re-generated):
-```rm -f /etc/nginx/conf.d/default_https.conf```
+```
+rm -f /etc/nginx/conf.d/default_https.conf
+```
 
 ## Final notes
 After you edit the files above, purge Nginx's cache & temp files which will restart both Apache & Nginx.
 
 And finally, test that Nginx is listening on IPv6 by executing this in the terminal (as root user):
-```netstat -tulpna | grep nginx```
+```
+netstat -tulpna | grep nginx
+```
 
 If you see "tcp6..." entries with Nginx on them, you're good to go!
 
