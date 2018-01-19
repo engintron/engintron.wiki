@@ -34,6 +34,7 @@ Documents are organized in the following sections...
 * [Change the location of Nginx cache & temp files](https://github.com/engintron/engintron/wiki/Change-the-location-of-Nginx-cache-&-temp-files)
 * [Cron job to purge Nginx cache & temp files](https://github.com/engintron/engintron/wiki/Cron-job-to-purge-Nginx-cache-&-temp-files)
 * [SSL certificate considerations with cPanel's AutoSSL](https://github.com/engintron/engintron/wiki/SSL-certificate-considerations-with-cPanel's-AutoSSL)
+* [Enable IPv6 support in Nginx (for IPv6 capable servers)](https://github.com/engintron/engintron/wiki/Enable-IPv6-support-in-Nginx)
 
 ## BEYOND ENGINTRON - OPTIMIZATION GUIDES
 * [cPanel WHM initial optimal setup](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-cPanel-WHM-initial-optimal-setup)
