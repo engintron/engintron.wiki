@@ -1,3 +1,5 @@
+_The following instructions apply to v1.8.7 build number 20180119 and later..._
+
 IPv6 support is by default commented out in Nginx's configuration files. That's because servers that do not yet support IPv6 will cause Nginx to report errors when checking its configuration:
 
 ```
