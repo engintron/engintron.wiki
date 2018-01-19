@@ -27,7 +27,7 @@ Let's enable using IPv6 resolvers first.
 ```
 to this:
 ```
-resolver                      8.8.8.8 8.8.4.4 [2001:4860:4860::8888] [2001:4860:4860::8844];
+resolver                       8.8.8.8 8.8.4.4 [2001:4860:4860::8888] [2001:4860:4860::8844];
 ```
 
 and below that, change this:
@@ -36,7 +36,7 @@ resolver                       8.8.8.8 8.8.4.4;
 ```
 to this:
 ```
-#resolver                       8.8.8.8 8.8.4.4;
+#resolver                      8.8.8.8 8.8.4.4;
 ```
 
 ### b) /etc/nginx/conf.d/default.conf
