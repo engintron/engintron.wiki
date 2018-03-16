@@ -1,5 +1,10 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Mar 16th, 2018 - v1.8.8
+* Resolved a potential security issue in which resellers with access to Engintron's WHM app could view (but not edit) any system file on the server, by manipulating the edit view URL in Engintron's WHM app. Issue originally referenced here: https://github.com/engintron/engintron/issues/768
+* Added APCu setup support for PHP 7.2 and fixed an issue (in recent cPanel releases) where *pecl.ini files would attempt to load the APCu binaries and thus generate an error_log at the root of your cPanel server. For installing APCu on your server, refer to [this wiki entry](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Install-APC(u)-in-cPanel).
+* Updated IPv6 syntax in Nginx configuration files. IPv6 is still not enabled by default as in systems without native IPv6 networking enabled, Nginx will fail to compile its configuration files and thus stop serving websites.
+
 ### Nov 21st, 2017 - v1.8.7
 * Updated the way Nginx's HTTPS vhosts are regenerated when Apache's configuration is updated. Additionally, a log file of the last restart of Nginx & Apache is created at `/etc/nginx/utilities/https_vhosts.log` with a timestamp at the top of the file.
 * Updated Apache httpd.conf path check (to cover different installations reported by users) and increased the interval time for checking when that file changes from 10 to 15 secs per minute to allow less powerful servers to have time to generate both their Apache and Nginx configurations in time. That interval can also be manually changed to a higher value if required. See the top of the file `/etc/nginx/utilities/https_vhosts.sh` and adjust accordingly. Until there's a permanent configuration option for this, you'll have to manually update your custom interval time whenever you update Engintron.
