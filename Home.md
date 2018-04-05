@@ -35,8 +35,6 @@ Documents are organized in the following sections...
 * [Cron job to purge Nginx cache & temp files](https://github.com/engintron/engintron/wiki/Cron-job-to-purge-Nginx-cache-&-temp-files)
 * [SSL certificate considerations with cPanel's AutoSSL](https://github.com/engintron/engintron/wiki/SSL-certificate-considerations-with-cPanel's-AutoSSL)
 * [Enable IPv6 support in Nginx (for IPv6 capable servers)](https://github.com/engintron/engintron/wiki/Enable-IPv6-support-in-Nginx)
-* [CentOS 6 and HTTP 2 ALPN support
-](https://github.com/engintron/engintron/wiki/CentOS-6-and-HTTP-2-ALPN-support)
 
 ## BEYOND ENGINTRON - OPTIMIZATION GUIDES
 * [cPanel WHM initial optimal setup](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-cPanel-WHM-initial-optimal-setup)
@@ -48,6 +46,12 @@ Documents are organized in the following sections...
 
 ## EXTENDING ENGINTRON
 * [3rd party scripts for Engintron](https://github.com/engintron/engintron/wiki/3rd-party-scripts-for-Engintron)
+
+## USER CONTRIBUTED GUIDES
+* [CentOS 6 and HTTP 2 ALPN support
+](https://github.com/engintron/engintron/wiki/CentOS-6-and-HTTP-2-ALPN-support)
+* [Offload HTTPS traffic to Nginx only
+](https://github.com/engintron/engintron/wiki/Offload-HTTPS-traffic-to-Nginx-only)
 
 **Thank you for using Engintron!**
 
