@@ -1,0 +1,12 @@
+This issue surfaced after March 2018 and it basically boils down to Nginx being replaced by a copy referenced in the EPEL repository that some cPanel users/admins have added to their server.
+
+The solution is to disable that behaviour obviously and stop the official Nginx build being replaced by the one from the EPEL repository.
+
+So if you have the EPEL repository configured on your cPanel server (/etc/yum.repos.d/epel.repo is present), do the following:
+```
+$ printf "\nexclude=nginx*\n" >> /etc/yum.repos.d/epel.repo
+$ yum remove nginx
+$ yum clean all
+$ /engintron.sh remove
+$ /engintron.sh install
+```
