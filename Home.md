@@ -6,9 +6,11 @@ Looking for future development of Engintron? Have a look at the Development Road
 
 Documents are organized in the following sections...
 
+## MUST READ
+* [Requirements](https://github.com/engintron/engintron/wiki/Requirements)
+
 ## GENERAL
 * [Preface](https://github.com/engintron/engintron/wiki/01.-Preface)
-* [Requirements](https://github.com/engintron/engintron/wiki/Requirements)
 * [Installation (and updates)](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates))
 * [Uninstalling](https://github.com/engintron/engintron/wiki/03.-Uninstalling)
 * [Using Engintron](https://github.com/engintron/engintron/wiki/04.-Using-Engintron)
