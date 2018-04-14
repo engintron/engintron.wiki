@@ -2,7 +2,7 @@ This issue surfaced after March 2018 and it basically boils down to Nginx being 
 
 The solution is to disable that behaviour obviously and stop the official Nginx build being replaced by the one from the EPEL repository.
 
-So if you have the EPEL repository configured on your cPanel server (/etc/yum.repos.d/epel.repo is present), execute the following one-liner (double-click below to select everything):
+So if you have the EPEL repository configured on your cPanel server (/etc/yum.repos.d/epel.repo is present), execute the following one-liner (triple-click below to select everything):
 ```
 $ sed -i "s/enabled=1/enabled=1\nexclude=nginx\*/" /etc/yum.repos.d/epel.repo; yum remove nginx; yum clean all; /engintron.sh remove; cd /; rm -f engintron.sh; wget --no-check-certificate https://raw.githubusercontent.com/engintron/engintron/master/engintron.sh; bash engintron.sh install
 ```
