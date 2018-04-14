@@ -20,13 +20,13 @@ Documents are organized in the following sections...
 * [Engintron Roadmap](https://github.com/engintron/engintron/wiki/Engintron-Roadmap)
 
 ## TROUBLESHOOTING
+* ["Welcome to Nginx on Fedora" showing on all sites after upgrading Engintron or cPanel (aka Nginx from EPEL repo issue)
+](https://github.com/engintron/engintron/wiki/%22Welcome-to-Nginx-on-Fedora%22-showing-on-all-sites-after-upgrading-Engintron-or-cPanel-(aka-Nginx-from-EPEL-repo-issue))
 * [Check if visitor IPs are properly logged in Apache after installing Engintron](https://github.com/engintron/engintron/wiki/Check-if-visitor-IPs-are-properly-logged-in-Apache-after-installing-Engintron)
 * [How to uninstall other Nginx plugins for cPanel (before installing Engintron)](https://github.com/engintron/engintron/wiki/How-to-uninstall-other-Nginx-plugins-for-cPanel-(before-installing-Engintron))
 * [Fix "localhost could not be resolved" entries in your Nginx log files](https://github.com/engintron/engintron/wiki/Fix-%22localhost-could-not-be-resolved%22-entries-in-your-Nginx-log-files)
 * [Fix "110: Connection timed out" errors appearing in Nginx logs](https://github.com/engintron/engintron/wiki/Fix-%22110:-Connection-timed-out%22-errors-appearing-in-Nginx-logs)
 * [SSL certificate changes not visible in Nginx? Here's a possible explanation & solution](https://github.com/engintron/engintron/wiki/SSL-certificate-changes-not-visible-in-Nginx%3F-Here's-a-possible-explanation-&-solution)
-* ["Welcome to Nginx on Fedora" showing on all sites after upgrading Engintron or cPanel (aka Nginx from EPEL repo issue)
-](https://github.com/engintron/engintron/wiki/%22Welcome-to-Nginx-on-Fedora%22-showing-on-all-sites-after-upgrading-Engintron-or-cPanel-(aka-Nginx-from-EPEL-repo-issue))
 
 ## ADDITIONAL INFO, SETUP & GOTCHAS
 * [About Engintron's micro caching features](https://github.com/engintron/engintron/wiki/About-Engintron's-micro-caching-features)
