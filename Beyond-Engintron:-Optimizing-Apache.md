@@ -14,8 +14,8 @@ To give you an idea, this is a good starting point (for most servers):
 	ServerLimit         500  
 	MaxRequestWorkers   500 (this option was previously called MaxClients in Apache v2.2)  
 	MaxRequestsPerChild 4000  
-	Timeout             20
+	Timeout             300
 
-Especially the "Timeout" setting, when switched from the default value of 300 to 20 can make a huge difference in terms of CPU/RAM load. Don't go beyond 20 though ;)
+Especially the "Timeout" setting, can be lowered to say 120 or 60 (seconds) and make a huge difference in terms of CPU/RAM load.
 
 In WHM, these Apache directives can be configured under "Service Configuration" >> "Apache Configuration" >> "Global Configuration".
