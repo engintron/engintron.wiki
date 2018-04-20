@@ -39,7 +39,7 @@ net.ipv4.tcp_window_scaling = 1
 vm.swappiness = 0
 ```
 
-To make these changes active, simply type this command as root user via SSH:
+To apply these changes, simply type this command as root user via SSH:
 
 ```
 $ sysctl -p
