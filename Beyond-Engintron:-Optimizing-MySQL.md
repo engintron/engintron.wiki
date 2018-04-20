@@ -2,13 +2,15 @@ cPanel ships with MySQL un-optimized by default. This is not to ensure compatibi
 
 If you use Engintron, you'll notice there's an option to directly edit MySQL's my.cnf file - which is the main configuration file for MySQL. If you don't use Engintron (really?), then simply edit that file (it's located under /etc/my.cnf) using "nano" or an SFTP connection to the root directory of your server, so you can download, edit and then re-upload this file.
 
-Let's assume you use Engintron (the easy way). Open up (to edit) my.cnf via Engintron's WHM app dashboard.
+Let's assume you use Engintron (the easy way). Open my.cnf via Engintron's WHM app dashboard.
 
 Select all the contents of the my.cnf file and delete them.
 
-Now paste back in, the contents of the my.cnf file you'll find here:
+Copy the contents of the my.cnf file you'll find here:
 
-https://gist.github.com/fevangelou/0da9941e67a9c9bb2596 (updated July 2016 - now includes a full troubleshooting section)
+https://gist.github.com/fevangelou/0da9941e67a9c9bb2596
+
+Paste them in the "my.cnf" editor window.
 
 Depending on your CPU count and RAM, adapt the configuration based on the comments it has next to each value. if there is no comment beside a value, you don't need to change it.
 
