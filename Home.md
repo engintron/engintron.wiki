@@ -56,6 +56,7 @@ Documents are organized in the following sections...
 ](https://github.com/engintron/engintron/wiki/CentOS-6-and-HTTP-2-ALPN-support)
 * [Offload HTTPS traffic to Nginx only
 ](https://github.com/engintron/engintron/wiki/Offload-HTTPS-traffic-to-Nginx-only)
+* [How to log real visitor IP when using Engintron on cPanel/WHM](https://www.damchey.com/2018/01/how-to-log-real-visitor-ip-when-using-engintron-on-cpanel/) [this will probably be included in v1.8.10 or 1.8.11 of Engintron]
 
 **Thank you for using Engintron!**
 
