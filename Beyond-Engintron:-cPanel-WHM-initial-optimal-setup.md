@@ -6,16 +6,16 @@ _(These steps are generally recommended for newly launched cPanel servers)_
 
 
 ### Configure your cPanel/WHM server
-- Set the server time under: Home » Server Configuration » Server Time
-- If you're using Google Analytics or don't care about statistics gathering, disable all statistics software under: Home » Server Configuration » Statistics Software Configuration
-- Set this if it's not already setup by your hosting company: Home » Networking Setup » Resolver Configuration
-- Disable unneeded services (e.g. DNS or mail services or spamd)
-- Enable shell fork bomb protection under: Home » Security Center » Shell Fork Bomb Protection
-- Enable: Home » Security Center » cPHulk Brute Force Protection - make sure to whitelist the IPs through which you'll be logging into your server as root.
-- Install CSF (an IPTables frontend & more) and make sure ports 8080 & 8443 are open. More info at: http://www.configserver.com/free/csf/install.txt - If you're wondering why these ports, well, these are used by Apache (8080) when you have Nginx installed via Engintron and port 8443 is to be used in the future by Engintron.
-- Update MySQL under Software » MySQL Upgrade
-- If you are (still) using EasyApache 3, you can install this EasyApache build https://engintron.com/files/cpanel/engintron.dtd under Software » EasyApache (Apache Update) - make sure you select FCGI in the PHP Handler option (if it's not already selected) and definitely go for Apache 2.4.
-- If you are using EasyApache 4, a great start is the profile named "All PHP Options + OpCache".
-- Follow the rest of the "Beyond Engintron" guides in this wiki to optimize Apache, MySQL, PHP/FastCGI, CentOS and also install APC(u) for PHP.
+- Under "Server Configuration » Server Time", verify the server's time.
+- Under "Networking Setup » Resolver Configuration", make sure the resolvers are properly set. 
+- If you're using Google Analytics, Piwik etc. or don't care about statistics gathering in the server, under "Server Configuration » Statistics Software Configuration" disable all statistics software.
+- Under "Service Configuration » Service Manager" disable services you don't need, e.g. DNS (if you manage DNS records offsite), mail services (if you use SaaS like Google Apps or Zoho Mail), spamd (if you won't use the local email server) etc.
+- Under "Security Center » cPHulk Brute Force Protection", enable that option and make sure to whitelist the IPs through which you'll be logging into your server as root.
+- If you want to allow SSH/terminal access to cPanel users, under "Security Center » Shell Fork Bomb Protection" make sure you enable that option.
+- Using the terminal, install CSF (an IPTables frontend & more) and afterwards configure it so that ports 8080 & 8443 are allowd for Apache to work properly when Engintron (and thus Nginx) is installed. Installation instructions at: https://download.configserver.com/csf/install.txt
+- Under "cPanel » Manage Plugins", install Munin to keep track of how resources are consumed on your server.
+- Under "Software » MySQL/MariaDB Upgrade", choose the database software and version you want to use.
+- Depending on your EasyApache version (EA3 or EA4), grab the latest profile here to install: https://github.com/engintron/engintron/tree/master/cpanel/EasyApache_Profiles
 - Install Engintron (of course) :)
+- Follow the rest of the "Beyond Engintron" guides in this wiki to optimize Apache, MySQL, PHP and CentOS.
 - Finally, setup your user accounts and domains in cPanel/WHM
