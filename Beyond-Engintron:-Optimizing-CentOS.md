@@ -8,7 +8,7 @@ Nginx, as provided by Engintron, is already optimized to handle a large number o
 
 So what remains to be done is tweak a couple of system files in CentOS (these files also exist in other Linux distributions like Ubuntu or Debian).
 
-The first file to edit is: /etc/security/limits.conf
+The first file to edit is: **/etc/security/limits.conf**
 
 At the very bottom of this file, add the following lines:
 
@@ -24,7 +24,7 @@ root    soft    nofile  32768
 root    hard    nofile  65535
 ```
 
-Now edit the file: /etc/sysctl.conf
+Now edit the file: **/etc/sysctl.conf**
 
 At the very bottom of this file, add the following lines:
 
