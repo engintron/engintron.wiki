@@ -1,5 +1,15 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### Apr 27th, 2018 - v1.8.10
+* The Engintron WHM app will now open within the cPanel UI and not in a new window. Includes various small code improvements as well.
+* Fixed updating /engintron.sh file when updating Engintron from the terminal.
+* Added dynamic cache exclusions for Invision Power Board/Suite versions 4.x (3.x rules where already present). 
+* Nginx proxy rules for cPanel-specific subdomains (e.g. cpanel.*, whm.*, webdisk.* etc.) have been commented out for both HTTP and HTTPS traffic. This allows cPanel or LetsEncrypt certificates to now be issued for these subdomains as well.
+* Updated Nginx mime type definitions (covers additions to documents file types, web fonts etc.).
+* Properly restart MySQL when applying any configuration in my.cnf. You previously required to execute terminal commands manually when changing values that required "flushing" MySQL's temp files (ib_logfile*). The means you can fully manage your MySQL's configuration from the Engintron WHM app entirely. And don't forget to use this uber-awesome optimized my.cnf config: https://gist.github.com/fevangelou/0da9941e67a9c9bb2596
+* Restart PHP-FPM whenever Apache is restarted in various Engintron operations.
+* Bundled optimized EasyApache 3 & EasyApache 4 profiles with Engintron. See the related guides in the Engintron Wiki.
+
 ### Apr 16th, 2018 - v1.8.9
 * Resolve issue with Nginx being installed from the EPEL software repository (when present) instead of the official one (from Nginx.org). More info on the issue can be found [in this Engintron Wiki post](https://github.com/engintron/engintron/wiki/%22Welcome-to-Nginx-on-Fedora%22-showing-on-all-sites-after-upgrading-Engintron-or-cPanel-(aka-Nginx-from-EPEL-repo-issue)).
 * Commented "Access-Control-Allow-Origin..." line in static file serving definitions for web fonts as it was causing issues for folks using CDNs.
