@@ -1,7 +1,7 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
 ### Apr 27th, 2018 - v1.8.10
-* The Engintron WHM app will now open within the cPanel UI and not in a new window. Includes various small code improvements as well.
+* The Engintron WHM app will now open within the cPanel UI and not in a new window. Includes various small code improvements as well. Keep in mind that when you navigate Engintron's options, the WHM sidebar will always expand (and not maintain its state). This is a bug in the cPanel WHP PHP API for which the cPanel team is aware of and will be (hopefully) sorted soon.
 * Fixed updating /engintron.sh file when updating Engintron from the terminal.
 * Added dynamic cache exclusions for Invision Power Board/Suite versions 4.x (3.x rules where already present). 
 * Nginx proxy rules for cPanel-specific subdomains (e.g. cpanel.*, whm.*, webdisk.* etc.) have been commented out for both HTTP and HTTPS traffic. This allows cPanel or LetsEncrypt certificates to now be issued for these subdomains as well.
