@@ -30,13 +30,13 @@ At the very bottom of this file, add the following lines:
 
 ```
 # Performance Tuning
-fs.file-max = 65535
-net.core.netdev_max_backlog = 65535
-net.core.somaxconn = 65535
+fs.file-max = 2097152
+net.core.netdev_max_backlog = 131070
+net.core.somaxconn = 131070
 net.ipv4.tcp_max_syn_backlog = 3240000
 net.ipv4.tcp_max_tw_buckets = 1440000
 net.ipv4.tcp_window_scaling = 1
-vm.swappiness = 0
+vm.swappiness = 30
 ```
 
 To apply these changes, simply type this command as root user via SSH:
