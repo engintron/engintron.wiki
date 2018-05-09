@@ -43,9 +43,11 @@ Documents are organized in the following sections...
 ## BEYOND ENGINTRON - OPTIMIZATION GUIDES
 * [cPanel WHM initial optimal setup](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-cPanel-WHM-initial-optimal-setup)
 * [Optimizing MySQL](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-MySQL)
+* [Install APC(u) in cPanel](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Install-APC(u)-in-cPanel)
+* [Install Memcached in cPanel (EasyApache 4 only)](https://github.com/engintron/engintron/wiki/Install-Memcached-in-cPanel-(EasyApache-4-only))
 * [Optimizing Apache](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-Apache)
 * [Optimizing PHP FastCGI (EasyApache 3 only)](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-PHP-FastCGI-(under-EasyApache-3))
-* [Install APC(u) in cPanel](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Install-APC(u)-in-cPanel)
+
 * [Optimizing CentOS](https://github.com/engintron/engintron/wiki/Beyond-Engintron:-Optimizing-CentOS)
 
 ## EXTENDING ENGINTRON
