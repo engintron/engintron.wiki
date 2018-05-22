@@ -3,18 +3,8 @@
 ### May 22nd, 2018 - v1.8.11
 * Updated WooCommerce exclusions (cookies and paths) so expect even better performance & behaviour with WordPress/WooCommerce sites. If you host exclusively WordPress sites, you can now safely increase "proxy_cache_valid" in /etc/nginx/proxy_params_dynamic from "1s" (1 second - aka micro-caching) to minutes (e.g. "3m"). If you do this, Nginx can serve dynamic content entirely from its cache for content that CAN be cached, so expect a MAJOR boost in performance. You're welcome :)
 * Main Nginx configuration has been updated for improved performance for busy sites/servers.
-* Added installer for Memcached in cPanel with EA4. WordPress, Joomla and other CMSs/apps that can utilize Memcached will see significant performance improvements. The installer is located in /usr/local/src/engintron/utilities/ after you install v1.8.11. Execute it with:
-```
-$ cd /usr/local/src/engintron/utilities/
-$ chmod +x install_memcached_in_cpanel_ea4.sh
-$ ./install_memcached_in_cpanel_ea4.sh
-```
-This will install Memcached with a 256M cache pool size. If you want more (e.g. 512M), execute the installer like this:
-```
-$ ./install_memcached_in_cpanel_ea4.sh 512M
-```
+* Added installer for Memcached in cPanel with EA4. WordPress, Joomla and other CMSs/apps that can utilize Memcached will see significant performance improvements. Installation instructions can be found here: https://github.com/engintron/engintron/wiki/Install-Memcached-in-cPanel-(EasyApache-4-only)
 * Disabled any type of caching for cPanel specific subdomains (e.g. webmail.domain.tld, cpanel.domain.tld etc.).
-
 
 ### Apr 27th, 2018 - v1.8.10
 * The Engintron WHM app will now open within the cPanel UI and not in a new window. Includes various small code improvements as well. Keep in mind that when you navigate Engintron's options, the WHM sidebar will always expand (and not maintain its state). This is a bug in the cPanel WHP PHP API for which the cPanel team is aware of and will be (hopefully) sorted soon.
