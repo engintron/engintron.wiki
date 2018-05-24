@@ -1,5 +1,9 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### May 24th, 2018 - v1.8.12
+* Commented out "proxy_cache_background_update" from /etc/nginx/proxy_params_dynamic as it was forcing the 1s micro-cache for form submissions (using POST, redirect, GET) which is pretty normal to submit in less than 1 second. This option was a performance fail-safe, so it's left commented out in case anyone wants to use (and knows it won't conflict with their sites/apps).
+* Mute PHP warning being output in /etc/nginx/utilities/https_vhosts.php and thus breaking the HTTPS vhost generation, when the timezone is not configured in PHP's settings. 
+
 ### May 22nd, 2018 - v1.8.11
 * Updated WooCommerce exclusions (cookies and paths) so expect even better performance & behaviour with WordPress/WooCommerce sites. If you host exclusively WordPress sites, you can now safely increase "proxy_cache_valid" in /etc/nginx/proxy_params_dynamic from "1s" (1 second - aka micro-caching) to minutes (e.g. "3m"). If you do this, Nginx can serve dynamic content entirely from its cache for content that CAN be cached, so expect a MAJOR boost in performance. You're welcome :)
 * Main Nginx configuration has been updated for improved performance for busy sites/servers.
