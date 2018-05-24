@@ -45,4 +45,6 @@ To apply these changes, simply type this command as root user via SSH:
 $ sysctl -p
 ```
 
+If you error with "net.core.somaxconn" not being merged, change its value to "65535" and then re-merge with `$ sysctl -p`.
+
 The changes are now active and your system is able to handle more concurrent network connections (always limited by your server's available uplink though) as well as keep more open files at the same time, which is inevitable when serving lots of page views per month (in total) and generally have a busy server.
