@@ -1,5 +1,10 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### June 29th, 2018 - v1.8.13
+* Added support for installing Engintron on Amazon Linux AMI (based on CentOS 6) and Amazon Linux 2 (based on CentOS 7).
+* Added new Memcached installer that does not use the EA4 Experimental repo from cPanel for the PHP modules but PECL (the original source) directly. This installer will also configure the related PHP module for Memcached for PHP 7.2 (unlike the EA4 Experimental repo which still has no support for 7.2). Install with `bash /usr/local/src/engintron/utilities/install_memcached_in_cpanel_ea4_no_exp_repo.sh`.
+* Added new EA4 profile (v2) which includes additional Apache modules (e.g. FastCGI) and ionCube v10 PHP modules for all PHP versions from 5.6 to 7.2.
+
 ### May 24th, 2018 - v1.8.12
 * Commented out "proxy_cache_background_update" from /etc/nginx/proxy_params_dynamic as it was forcing the 1s micro-cache for form submissions (using POST, redirect, GET) which is pretty normal to submit in less than 1 second. This option was a performance fail-safe, so it's left commented out in case anyone wants to use (and knows it won't conflict with their sites/apps).
 * Mute PHP warning being output in /etc/nginx/utilities/https_vhosts.php and thus breaking the HTTPS vhost generation, when the timezone is not configured in PHP's settings. 
