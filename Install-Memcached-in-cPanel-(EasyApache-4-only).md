@@ -26,3 +26,17 @@ https://gist.github.com/fevangelou/c4852324c9f218870ffd5fbb2ddde591
 Although the script was written for CentOS 7, it should work on CentOS 6 as well provided you're also using EasyApache 4. Likewise, it should work on CloudLinux 6 & 7.
 
 If you have EasyApache 3 still installed on your server, this option won't work for you.
+
+
+### UPDATED ON JUNE 29TH 2018
+If you get problems with cPanel's EA4 Experimental repo which is used by the installer above, you'll find an additional Memcached installer since v1.8.13 of Engintron that uses the PECL repos for installing the required PHP modules, which also happen to include support for PHP 7.2 (which the EA4 Experimental repo does not yet offer).
+
+Use the additional installer with:
+```
+bash /usr/local/src/engintron/utilities/install_memcached_in_cpanel_ea4_no_exp_repo.sh
+```
+
+or if you want a different pool size for Memcached (e.g. 512M), execute:
+```
+bash /usr/local/src/engintron/utilities/install_memcached_in_cpanel_ea4_no_exp_repo.sh 512M
+```
