@@ -1,5 +1,19 @@
 ***To update to a newer version of Engintron, [please have a look here](https://github.com/engintron/engintron/wiki/02.-Installation-(and-updates)).***
 
+### July 24th, 2018 - v1.9.0
+* Re-use common Nginx definitions for both HTTP and HTTPS traffic.
+* Allow $scheme to be overridden (e.g. when there's a need to proxy traffic to a custom Node.js app in a regular "public_html" folder). This actually makes hosting Node.js apps ideal using Engintron as to do this with Apache is nearly impossible if the required proxy module is not built in EA3 or EA4. An example rule for a Node.js app would be (set in your "custom rules" in Engintron):
+```
+if ($host ~ "mynodeapp.com") {
+    set $PROXY_SCHEME "http";
+    set $PROXY_TO_PORT 3000;
+}
+```
+See how the port is overridden and the protocol enforced internally to HTTP only for both external HTTP and HTTPS requests (a Node.js app may listen on a single port and on HTTP only). Node.js app hosting in cPanel couldn't be simpler than this.
+* Use cPanel's main PHP binary for any PHP related functions (e.g. HTTPS vhost generation).
+* Removed the "PHP" section in Engintron's WHM app as it was mostly used for server's with EasyApache 3.
+* Fix Apache diagnostics display (in Engintron's WHM app) in all CentOS 7 environments.
+
 ### June 29th, 2018 - v1.8.13
 * Added support for installing Engintron on Amazon Linux AMI (based on CentOS 6) and Amazon Linux 2 (based on CentOS 7).
 * Added new Memcached installer that does not use the EA4 Experimental repo from cPanel for the PHP modules but PECL (the original source) directly. This installer will also configure the related PHP module for Memcached for PHP 7.2 (unlike the EA4 Experimental repo which still has no support for 7.2). Install with `bash /usr/local/src/engintron/utilities/install_memcached_in_cpanel_ea4_no_exp_repo.sh`.
