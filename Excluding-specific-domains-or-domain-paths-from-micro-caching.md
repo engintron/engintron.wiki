@@ -21,3 +21,9 @@ So in the example above, we exclude:
 Remember that after you do any such changes to your "Custom Rules" file, you need to:
 a) First check if Nginx's configuration is valid - you may have mistyped something - use the related command in Engintron's WHM app
 b) Restart Apache & Nginx afterwards
+
+Similarly to the above example, if you just add:
+```
+set $CACHE_BYPASS_FOR_DYNAMIC 1; # Disables micro-caching
+```
+directly in your custom rules file, then micro-caching is disabled for all domains (server-wide).
